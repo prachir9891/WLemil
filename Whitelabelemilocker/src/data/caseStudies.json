@@ -1,0 +1,200 @@
+[
+  {
+    "id": "case-1",
+    "title": "RocketPay App",
+    "description": "A modern EMI-focused platform built for fast onboarding, secure device control, and smooth EMI recovery. Designed for scalable lending workflows with real-time tracking and role-based dashboards.",
+    "image": "/assets/RocketPay.webp"
+  },
+  {
+    "id": "case-2",
+    "title": "Gorkha App",
+    "description": "A robust EMI management solution for regional finance and distribution networks, enabling streamlined EMI monitoring, remote lock/unlock, and efficient retailer–customer coordination.",
+    "image": "/assets/Gorkha-App.webp"
+  },
+  {
+    "id": "case-3",
+    "title": "Brilliant App",
+    "description": "A secure, enterprise-ready EMI Locker solution focused on device control, payment discipline, and operational transparency with analytics-driven insights.",
+    "image": "/assets/Brilliant-App.webp"
+  },
+  {
+    "id": "case-4",
+    "title": "Tiger EMI App",
+    "description": "A high-performance EMI Locker ecosystem designed for aggressive recovery workflows, automated lock logic, and scalable reporting across large customer bases.",
+    "image": "/assets/Tiger-EMI-App.webp"
+  },
+  {
+    "id": "case-5",
+    "title": "Mobi Shield App",
+    "description": "Secure EMI locker app built for device control and smooth recovery workflows, operations.",
+    "image": "/assets/Mobi-Shield-App.svg"
+  },
+  {
+    "id": "case-6",
+    "title": "Reptile EMI Security Plus",
+    "description": "Recovery-ready EMI locker with strong control flows and secure operations. Downloads: 5K+.",
+    "image": "/assets/Reptile-EMI-Security-Plus.svg"
+  },
+  {
+    "id": "case-7",
+    "title": "EMI Trackon",
+    "description": "EMI tracking + device discipline app built for finance and lending teams. Downloads: 5K+.",
+    "image": "/assets/EMI-Trackon.svg"
+  },
+  {
+    "id": "case-8",
+    "title": "Flato Emi Locker",
+    "description": "Lightweight EMI locker for controlled access, recovery actions, and daily EMI monitoring. Downloads: 1K+.",
+    "image": "/assets/Flato-Emi-Locker.svg"
+  },
+  {
+    "id": "case-9",
+    "title": "Emi Sathi",
+    "description": "Retailer-customer EMI coordination app with secure control and recovery-first flows. Downloads: 10K+.",
+    "image": "/assets/Emi-Sathi.svg"
+  },
+  {
+    "id": "case-10",
+    "title": "D SuperKey",
+    "description": "Key-based EMI control app supporting secure activation and recovery operations. Downloads: 10K+.",
+    "image": "/assets/D-SuperKey.svg"
+  },
+  {
+    "id": "case-11",
+    "title": "Refab",
+    "description": "EMI locker solution for controlled usage, lock logic, and recovery workflow execution. Downloads: 1K+.",
+    "image": "/assets/REFAB.svg"
+  },
+  {
+    "id": "case-12",
+    "title": "Phone Shield",
+    "description": "Device protection + EMI discipline app built for strict recovery and controlled access.  ",
+    "image": "/assets/Phone-Shield.svg"
+  },
+  {
+    "id": "case-13",
+    "title": "Smart Mobile Finance",
+    "description": "Finance-ready EMI locker supporting monitoring, device control, and recovery operations. Downloads: 1K+.",
+    "image": "/assets/Smart-Mobile-Finance.svg"
+  },
+  {
+    "id": "case-14",
+    "title": "EMI Safe App",
+    "description": "Secure EMI recovery app built for payment discipline and device-level control, enforcement.",
+    "image": "/assets/EMI-Safe-App.svg"
+  },
+  {
+    "id": "case-15",
+    "title": "Secure EMI Alpha",
+    "description": "Enterprise-style EMI locker with secure workflows, control logic, and recovery tracking.  ",
+    "image": "/assets/Secure-EMI-Alpha.svg"
+  },
+  {
+    "id": "case-16",
+    "title": "Track EMI",
+    "description": "EMI tracking + control app for daily collections visibility and recovery actions, insights.",
+    "image": "/assets/Track-EMI.svg"
+  },
+  {
+    "id": "case-17",
+    "title": "EMI Safe Guard",
+    "description": "Safe-guarded EMI locker built for strong device discipline and recovery monitoring, compliance.",
+    "image": "/assets/EMI-Safe-Guard.svg"
+  },
+  {
+    "id": "case-18",
+    "title": "TSUI Finance Locker",
+    "description": "Finance locker app supporting EMI discipline, device control and scalable recovery flows.  ",
+    "image": "/assets/TSUI-Finance-Locker.svg"
+  },
+  {
+    "id": "case-19",
+    "title": "LockPro",
+    "description": "Pro-grade lock workflows for EMI recovery and controlled usage during payment cycles.  ",
+    "image": "/assets/LockPro.svg"
+  },
+  {
+    "id": "case-20",
+    "title": "FARMIN EMI LOCKER",
+    "description": "EMI locker built for strict recovery controls, monitoring, and secure device discipline.  ",
+    "image": "/assets/FARMIN-EMI-LOCKER.svg"
+  },
+  {
+    "id": "case-21",
+    "title": "Leo EMI Locker",
+    "description": "EMI recovery locker with device control, tracking, and operational transparency, reporting.",
+    "image": "/assets/Leo-EMI-Locker.svg"
+  },
+  {
+    "id": "case-22",
+    "title": "Safe Super Key",
+    "description": "Super-key based EMI controls for activation, lock logic, and recovery workflows.  ",
+    "image": "/assets/Safe-Super-Key.svg"
+  },
+  {
+    "id": "case-23",
+    "title": "Suraksha EMI App",
+    "description": "Suraksha-focused EMI locker built for secure device control and recovery execution.  ",
+    "image": "/assets/Suraksha-EMI-App.svg"
+  },
+  {
+    "id": "case-24",
+    "title": "BDS EMI Locker",
+    "description": "EMI locker for device discipline, recovery actions, and scalable lending operations, management.",
+    "image": "/assets/BDS-EMI-Locker.svg"
+  },
+  {
+    "id": "case-25",
+    "title": "EMI Monster",
+    "description": "High-discipline EMI locker built for strict control, automation and recovery reporting.  ",
+    "image": "/assets/EMI-Monster.svg"
+  },
+  {
+    "id": "case-26",
+    "title": "InstenLock EMI Locker",
+    "description": "Recovery-first EMI locker supporting lock logic, device control and monitoring, automation.",
+    "image": "/assets/InstenLock-EMI-Locker.svg"
+  },
+  {
+    "id": "case-27",
+    "title": "Secure EMI",
+    "description": "Secure EMI locker built for device discipline, recovery workflows and scalable operations.  ",
+    "image": "/assets/Secure-EMI.svg"
+  },
+  {
+    "id": "case-28",
+    "title": "FinancePlus",
+    "description": "          EMI-focused finance application built for structured collections, device-level control, and scalable recovery workflows.          ",
+    "image": "/assets/financeplus.svg"
+  },
+  {
+    "id": "case-29",
+    "title": "Sarthi",
+    "description": "Secure tracker-led EMI locker built for device control, recovery discipline, and safe customer operations.",
+    "image": "/assets/Sarthi-Antitheft-Mobile-Tracker-logo.svg"
+  },
+  {
+    "id": "case-30",
+    "title": "Absolute",
+    "description": "EMI device-control app designed for collections tracking, lock workflows, and recovery execution.",
+    "image": "/assets/Absolute-logo.svg"
+  },
+  {
+    "id": "case-31",
+    "title": "MCD Pro Locker",
+    "description": "Pro-grade EMI locker built for payment discipline, remote lock/unlock, and transparent recovery monitoring.",
+    "image": "/assets/mcr-pro-locker-logo.svg"
+  },
+  {
+    "id": "case-32",
+    "title": "EMI Key Lock",
+    "description": "Key-driven EMI locking solution supporting controlled usage, automation, and structured recovery cycles at scale.",
+    "image": "/assets/EMI-Key-Lock-logo.svg"
+  },
+  {
+    "id": "case-33",
+    "title": "KVS Locker",
+    "description": "Multi-role EMI locker for retailers and distributors with device control, EMI visibility, and recovery workflows.",
+    "image": "/assets/KVS-Locker-logo.svg"
+  }
+]

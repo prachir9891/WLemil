@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "checks": [
+    "Navigation, callback sizing, focus, and Escape at 320px",
+    "Navigation, callback sizing, focus, and Escape at 390px",
+    "Navigation, callback sizing, focus, and Escape at 640px",
+    "Navigation, callback sizing, focus, and Escape at 768px",
+    "Navigation, callback sizing, focus, and Escape at 1024px",
+    "Navigation, callback sizing, focus, and Escape at 1440px",
+    "All 71 Blog cards fit mobile and tablet viewports without extra controls",
+    "Blog article opens with a stacked mobile layout",
+    "All 33 case studies render and the detail dialog opens the callback form",
+    "Mobile contact action opens its form",
+    "Direct policy-section links scroll after lazy loading",
+    "All six performance statistics remain visible on mobile",
+    "Reduced-motion content remains visible"
+  ],
+  "errors": []
+}

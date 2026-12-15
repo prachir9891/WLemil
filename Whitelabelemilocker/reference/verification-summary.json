@@ -1,0 +1,51 @@
+{
+  "productionBuild": "Passed",
+  "publicRoutes": {
+    "tested": 86,
+    "failed": 0,
+    "runtimeErrors": 0,
+    "report": "route-test-report.json"
+  },
+  "workflows": {
+    "checks": [
+      "Homepage renders with local fonts",
+      "Incorrect captcha is rejected",
+      "Callback request saves through the API",
+      "FAQ expands",
+      "Case study summary dialog opens and closes",
+      "Contact details copy to clipboard",
+      "Mobile page has no horizontal overflow",
+      "Mobile menu opens and Escape closes it",
+      "No browser runtime errors"
+    ],
+    "errors": [],
+    "passed": true
+  },
+  "visualVerification": {
+    "reference": "https://whitelabelemilocker.com",
+    "pairedScreenshotsDirectory": "comparisons/",
+    "finalScreenshots": [
+      "final-home-desktop.png",
+      "final-home-mobile.png",
+      "final-call-modal.png"
+    ],
+    "limitations": [
+      "Some bulk browser screenshot attempts timed out.",
+      "Animation phase, reference image loading, and changing live content can affect pixel differences.",
+      "Private authentication and internal dashboards require authorized reference access."
+    ],
+    "fixes": [
+      "Loaded Inter fonts with a CSS MIME type.",
+      "Restored the inline mission and vision background.",
+      "Localized the callback-dialog background and restored its backdrop.",
+      "Matched the original case-study image fallback."
+    ],
+    "remainingCaptureErrors": [
+      {
+        "route": "/",
+        "error": "page.screenshot: Timeout 60000ms exceeded."
+      }
+    ],
+    "pairedViewports": 99
+  }
+}

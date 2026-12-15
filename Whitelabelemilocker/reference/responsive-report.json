@@ -1,0 +1,6210 @@
+{
+  "widths": [
+    320,
+    360,
+    390,
+    600,
+    768,
+    1024,
+    1280,
+    1440
+  ],
+  "pageCount": 86,
+  "checks": 688,
+  "errors": [],
+  "issues": [],
+  "results": [
+    {
+      "path": "/",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/pricing",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/pricing",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/pricing",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/pricing",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/pricing",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/pricing",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/pricing",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/pricing",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/faqs",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/faqs",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/faqs",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/faqs",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/faqs",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/faqs",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/faqs",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/faqs",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/about-us",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/about-us",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/about-us",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/about-us",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/about-us",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/about-us",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/about-us",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/about-us",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/mission-vision",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/mission-vision",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/mission-vision",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/mission-vision",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/mission-vision",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/mission-vision",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/mission-vision",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/mission-vision",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/contact-us",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/contact-us",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/contact-us",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/contact-us",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/contact-us",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/contact-us",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/contact-us",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/contact-us",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/premium-clients",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/premium-clients",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/premium-clients",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/premium-clients",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/premium-clients",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/premium-clients",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/premium-clients",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/premium-clients",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/disclaimer",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/disclaimer",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/white-label-locker-software-security-features",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-locker-software-security-features",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-locker-software-security-features",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-locker-software-security-features",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-locker-software-security-features",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-locker-software-security-features",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-locker-software-security-features",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/white-label-locker-software-security-features",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-mdm-software",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-mdm-software",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-mdm-software",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-mdm-software",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-mdm-software",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-mdm-software",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-mdm-software",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-mdm-software",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-emi-locker-app",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-emi-locker-app",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-emi-locker-app",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-emi-locker-app",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-emi-locker-app",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-emi-locker-app",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-emi-locker-app",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/finance-locker-app-vs-emi-locker-app",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-choose-a-finance-locker-app",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-choose-a-finance-locker-app",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-choose-a-finance-locker-app",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-choose-a-finance-locker-app",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-choose-a-finance-locker-app",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-choose-a-finance-locker-app",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-choose-a-finance-locker-app",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-choose-a-finance-locker-app",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/finance-locker-app-for-nbfcs",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-for-nbfcs",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-for-nbfcs",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-for-nbfcs",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-for-nbfcs",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-for-nbfcs",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/finance-locker-app-for-nbfcs",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/finance-locker-app-for-nbfcs",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-software-for-finance-companies",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-for-finance-companies",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-for-finance-companies",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-for-finance-companies",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-for-finance-companies",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-for-finance-companies",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-for-finance-companies",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-software-for-finance-companies",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/phone-emi-overdue-for-30-days",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/phone-emi-overdue-for-30-days",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/phone-emi-overdue-for-30-days",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/phone-emi-overdue-for-30-days",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/phone-emi-overdue-for-30-days",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/phone-emi-overdue-for-30-days",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/phone-emi-overdue-for-30-days",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/phone-emi-overdue-for-30-days",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-paid-but-phone-still-locked",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-paid-but-phone-still-locked",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-paid-but-phone-still-locked",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-paid-but-phone-still-locked",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-paid-but-phone-still-locked",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-paid-but-phone-still-locked",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-paid-but-phone-still-locked",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-paid-but-phone-still-locked",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-improve-emi-collection-rates",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-improve-emi-collection-rates",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-improve-emi-collection-rates",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-improve-emi-collection-rates",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-improve-emi-collection-rates",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-improve-emi-collection-rates",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-improve-emi-collection-rates",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-improve-emi-collection-rates",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-demo-before-buying",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-demo-before-buying",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-demo-before-buying",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-demo-before-buying",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-demo-before-buying",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-demo-before-buying",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-demo-before-buying",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-demo-before-buying",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-software-prevent-duplicate-device-registrations",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-prevent-duplicate-device-registrations",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-prevent-duplicate-device-registrations",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-prevent-duplicate-device-registrations",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-prevent-duplicate-device-registrations",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-prevent-duplicate-device-registrations",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-software-prevent-duplicate-device-registrations",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-software-prevent-duplicate-device-registrations",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-automatic-phone-lock-missed-payment",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-automatic-phone-lock-missed-payment",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-automatic-phone-lock-missed-payment",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-automatic-phone-lock-missed-payment",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-automatic-phone-lock-missed-payment",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-automatic-phone-lock-missed-payment",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-automatic-phone-lock-missed-payment",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-automatic-phone-lock-missed-payment",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/financed-phone-lost-or-stolen-before-emi-completion",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/financed-phone-lost-or-stolen-before-emi-completion",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/financed-phone-lost-or-stolen-before-emi-completion",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/financed-phone-lost-or-stolen-before-emi-completion",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/financed-phone-lost-or-stolen-before-emi-completion",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/financed-phone-lost-or-stolen-before-emi-completion",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/financed-phone-lost-or-stolen-before-emi-completion",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/financed-phone-lost-or-stolen-before-emi-completion",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/manage-1000-financed-phones-emi-locker-app",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-1000-financed-phones-emi-locker-app",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-1000-financed-phones-emi-locker-app",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-1000-financed-phones-emi-locker-app",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-1000-financed-phones-emi-locker-app",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-1000-financed-phones-emi-locker-app",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-1000-financed-phones-emi-locker-app",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/manage-1000-financed-phones-emi-locker-app",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/manage-500-plus-emi-customers",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-500-plus-emi-customers",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-500-plus-emi-customers",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-500-plus-emi-customers",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-500-plus-emi-customers",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-500-plus-emi-customers",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/manage-500-plus-emi-customers",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/manage-500-plus-emi-customers",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-when-an-emi-locked-phone-goes-offline",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-when-an-emi-locked-phone-goes-offline",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-when-an-emi-locked-phone-goes-offline",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-when-an-emi-locked-phone-goes-offline",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-when-an-emi-locked-phone-goes-offline",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-when-an-emi-locked-phone-goes-offline",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-when-an-emi-locked-phone-goes-offline",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-when-an-emi-locked-phone-goes-offline",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-if-a-customer-factory-resets-a-financed-phone",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-if-a-customer-factory-resets-a-financed-phone",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-if-a-customer-factory-resets-a-financed-phone",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-if-a-customer-factory-resets-a-financed-phone",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-if-a-customer-factory-resets-a-financed-phone",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-if-a-customer-factory-resets-a-financed-phone",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-if-a-customer-factory-resets-a-financed-phone",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-if-a-customer-factory-resets-a-financed-phone",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/can-a-finance-company-legally-lock-your-phone-in-india",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-a-finance-company-legally-lock-your-phone-in-india",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-a-finance-company-legally-lock-your-phone-in-india",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-a-finance-company-legally-lock-your-phone-in-india",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-a-finance-company-legally-lock-your-phone-in-india",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-a-finance-company-legally-lock-your-phone-in-india",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-a-finance-company-legally-lock-your-phone-in-india",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/can-a-finance-company-legally-lock-your-phone-in-india",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/why-choose-white-label-emi-locker",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-choose-white-label-emi-locker",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-choose-white-label-emi-locker",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-choose-white-label-emi-locker",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-choose-white-label-emi-locker",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-choose-white-label-emi-locker",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-choose-white-label-emi-locker",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/why-choose-white-label-emi-locker",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/best-device-lock-app-for-mobile-distributors-in-india",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-device-lock-app-for-mobile-distributors-in-india",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-device-lock-app-for-mobile-distributors-in-india",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-device-lock-app-for-mobile-distributors-in-india",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-device-lock-app-for-mobile-distributors-in-india",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-device-lock-app-for-mobile-distributors-in-india",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-device-lock-app-for-mobile-distributors-in-india",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/best-device-lock-app-for-mobile-distributors-in-india",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-emi-lock-works-for-lenders-and-finance-companies",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-lock-works-for-lenders-and-finance-companies",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-lock-works-for-lenders-and-finance-companies",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-lock-works-for-lenders-and-finance-companies",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-lock-works-for-lenders-and-finance-companies",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-lock-works-for-lenders-and-finance-companies",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-lock-works-for-lenders-and-finance-companies",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-emi-lock-works-for-lenders-and-finance-companies",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-phone-lock-software-for-finance-companies-in-india",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-phone-lock-software-for-finance-companies-in-india",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-phone-lock-software-for-finance-companies-in-india",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-phone-lock-software-for-finance-companies-in-india",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-phone-lock-software-for-finance-companies-in-india",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-phone-lock-software-for-finance-companies-in-india",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-phone-lock-software-for-finance-companies-in-india",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-phone-lock-software-for-finance-companies-in-india",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/white-label-emi-locker-revenue-model-how-it-works",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-revenue-model-how-it-works",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-revenue-model-how-it-works",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-revenue-model-how-it-works",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-revenue-model-how-it-works",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-revenue-model-how-it-works",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-revenue-model-how-it-works",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/white-label-emi-locker-revenue-model-how-it-works",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-lock-vs-mdm-whats-the-difference",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-lock-vs-mdm-whats-the-difference",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-lock-vs-mdm-whats-the-difference",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-lock-vs-mdm-whats-the-difference",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-lock-vs-mdm-whats-the-difference",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-lock-vs-mdm-whats-the-difference",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-lock-vs-mdm-whats-the-difference",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-lock-vs-mdm-whats-the-difference",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/launch-your-own-emi-locker-app-with-unlimited-keys",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/launch-your-own-emi-locker-app-with-unlimited-keys",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/launch-your-own-emi-locker-app-with-unlimited-keys",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/launch-your-own-emi-locker-app-with-unlimited-keys",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/launch-your-own-emi-locker-app-with-unlimited-keys",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/launch-your-own-emi-locker-app-with-unlimited-keys",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/launch-your-own-emi-locker-app-with-unlimited-keys",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/launch-your-own-emi-locker-app-with-unlimited-keys",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-features-should-a-good-mobile-emi-locker-have",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-features-should-a-good-mobile-emi-locker-have",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-features-should-a-good-mobile-emi-locker-have",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-features-should-a-good-mobile-emi-locker-have",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-features-should-a-good-mobile-emi-locker-have",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-features-should-a-good-mobile-emi-locker-have",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-features-should-a-good-mobile-emi-locker-have",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-features-should-a-good-mobile-emi-locker-have",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/top-5-white-label-emi-locker-software-solutions-in-india",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-white-label-emi-locker-software-solutions-in-india",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-white-label-emi-locker-software-solutions-in-india",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-white-label-emi-locker-software-solutions-in-india",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-white-label-emi-locker-software-solutions-in-india",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-white-label-emi-locker-software-solutions-in-india",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/top-5-white-label-emi-locker-software-solutions-in-india",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/top-5-white-label-emi-locker-software-solutions-in-india",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/best-emi-locker-app-for-retailers-in-india-2026",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-for-retailers-in-india-2026",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-for-retailers-in-india-2026",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-for-retailers-in-india-2026",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-for-retailers-in-india-2026",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-for-retailers-in-india-2026",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/best-emi-locker-app-for-retailers-in-india-2026",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/best-emi-locker-app-for-retailers-in-india-2026",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/white-label-emi-locker-app-development-how-it-works",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-app-development-how-it-works",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-app-development-how-it-works",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-app-development-how-it-works",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-app-development-how-it-works",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-app-development-how-it-works",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/white-label-emi-locker-app-development-how-it-works",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/white-label-emi-locker-app-development-how-it-works",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/why-emi-locker-apps-essential-businesses",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-emi-locker-apps-essential-businesses",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-emi-locker-apps-essential-businesses",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-emi-locker-apps-essential-businesses",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-emi-locker-apps-essential-businesses",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-emi-locker-apps-essential-businesses",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/why-emi-locker-apps-essential-businesses",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/why-emi-locker-apps-essential-businesses",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-revenue-model-explained",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-revenue-model-explained",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-revenue-model-explained",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-revenue-model-explained",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-revenue-model-explained",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-revenue-model-explained",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-revenue-model-explained",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-revenue-model-explained",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/who-uses-emi-locker-apps-real-business",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/who-uses-emi-locker-apps-real-business",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/who-uses-emi-locker-apps-real-business",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/who-uses-emi-locker-apps-real-business",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/who-uses-emi-locker-apps-real-business",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/who-uses-emi-locker-apps-real-business",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/who-uses-emi-locker-apps-real-business",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/who-uses-emi-locker-apps-real-business",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-business-growth-india",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-business-growth-india",
+      "width": 360,
+      "pageWidth": 360,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-business-growth-india",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-business-growth-india",
+      "width": 600,
+      "pageWidth": 600,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-business-growth-india",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-business-growth-india",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog/emi-locker-app-business-growth-india",
+      "width": 1280,
+      "pageWidth": 1280,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    },
+    {
+      "path": "/blog/emi-locker-app-business-growth-india",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    }
+  ]
+}

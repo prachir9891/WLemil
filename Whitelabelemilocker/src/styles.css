@@ -1,0 +1,86 @@
+@layer theme, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@source './**/*.{js,jsx}';
+.clone-form-status {
+  padding: 12px 16px;
+  margin: 12px 0;
+  border-radius: 8px;
+  background: #eff6ff;
+  color: #0c53d8;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.clone-form-status[data-error="true"] {
+  background: #fff1f2;
+  color: #b91c1c;
+}
+.clone-backdrop {
+  position: fixed;
+  inset: 0;
+  background: #0008;
+  z-index: 1040;
+}
+.clone-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1060;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #0008;
+}
+.clone-modal > div {
+  background: white;
+  max-height: 90vh;
+  overflow: auto;
+  width: 520px;
+  max-width: 100%;
+  padding: 30px;
+  border-radius: 16px;
+  position: relative;
+}
+.clone-modal .clone-close {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  border: 0;
+  background: transparent;
+  font-size: 28px;
+}
+.clone-modal input,
+.clone-modal select,
+.clone-modal textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0;
+  border: 1px solid #dbe6ff;
+  border-radius: 6px;
+  font: inherit;
+}
+.clone-modal button[type="submit"] {
+  background: #0c53d8;
+  color: white;
+  border: 0;
+  padding: 12px 24px;
+  border-radius: 6px;
+  width: 100%;
+}
+.offcanvas.show {
+  visibility: visible !important;
+  transform: none !important;
+  z-index: 1050;
+}
+body.clone-overlay-open {
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    scroll-behavior: auto !important;
+    transition: none !important;
+  }
+}

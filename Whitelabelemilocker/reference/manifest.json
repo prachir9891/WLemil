@@ -1,0 +1,727 @@
+{
+  "origin": "https://whitelabelemilocker.com",
+  "capturedAt": "2026-12-08T11:08:33.109Z",
+  "pages": [
+    {
+      "route": "/",
+      "file": "home",
+      "title": "White Label EMI Locker App Development | Devolyt Technologies (Aditya Gupta)"
+    },
+    {
+      "route": "/white-label-emi-locker",
+      "file": "white-label-emi-locker",
+      "title": "White Label EMI Locker App Development | Custom Fintech Solutions | Devolyt"
+    },
+    {
+      "route": "/pricing",
+      "file": "pricing",
+      "title": "White Label EMI Locker Pricing — Build Your EMI App (₹5L to ₹15L) | Aditya Gupta, Founder &amp; CEO – Devolyt Technologies"
+    },
+    {
+      "route": "/faqs",
+      "file": "faqs",
+      "title": "Frequently Asked Questions — White Label EMI Locker | Devolyt Technologies"
+    },
+    {
+      "route": "/about-us",
+      "file": "about-us",
+      "title": "About Devolyt Technologies Pvt. Ltd. | Aditya Gupta — Founder &amp; CEO | White Label EMI Locker App Development"
+    },
+    {
+      "route": "/mission-vision",
+      "file": "mission-vision",
+      "title": "Our Mission &amp; Vision | Empowering Device Financing &amp; EMI Recovery | Devolyt"
+    },
+    {
+      "route": "/why-choose-us",
+      "file": "why-choose-us",
+      "title": "Why Choose Devolyt for White Label EMI Locker | Leading App Development"
+    },
+    {
+      "route": "/contact-us",
+      "file": "contact-us",
+      "title": "Contact Us | White Label EMI Locker App Consultation | Devolyt Technologies"
+    },
+    {
+      "route": "/premium-clients",
+      "file": "premium-clients",
+      "title": "Our Premium Clients | Top Rated Mobile App Development Company"
+    },
+    {
+      "route": "/business-case-studies",
+      "file": "business-case-studies",
+      "title": "EMI Locker Apps - Business Case Studies | Devolyt Technologies"
+    },
+    {
+      "route": "/blog",
+      "file": "blog",
+      "title": "White Label EMI Locker - Blogs &amp; News | Devolyt Technologies"
+    },
+    {
+      "route": "/disclaimer",
+      "file": "disclaimer",
+      "title": "Disclaimer — White Label EMI Locker | Aditya CRM &amp; Devolyt"
+    },
+    {
+      "route": "/terms-and-conditions",
+      "file": "terms-and-conditions",
+      "title": "Terms &amp; Conditions — White Label EMI Locker | Devolyt Technologies"
+    },
+    {
+      "route": "/acceptable-use-policy",
+      "file": "acceptable-use-policy",
+      "title": "Acceptable Use Policy — White Label EMI Locker | Devolyt Technologies"
+    },
+    {
+      "route": "/privacy-policy",
+      "file": "privacy-policy",
+      "title": "Privacy Policy — White Label EMI Locker | Devolyt Technologies"
+    },
+    {
+      "route": "/blog/white-label-locker-software-security-features",
+      "file": "blog__white-label-locker-software-security-features",
+      "title": "Is Your White Label Locker Software Secure? 7 Features to Check"
+    },
+    {
+      "route": "/blog/finance-locker-app-vs-mdm-software",
+      "file": "blog__finance-locker-app-vs-mdm-software",
+      "title": "Finance Locker App vs MDM Software: Which Does Your Business Need?"
+    },
+    {
+      "route": "/blog/finance-locker-app-vs-emi-locker-app",
+      "file": "blog__finance-locker-app-vs-emi-locker-app",
+      "title": "Finance Locker App vs EMI Locker App: Is There Any Difference?"
+    },
+    {
+      "route": "/blog/how-to-choose-a-finance-locker-app",
+      "file": "blog__how-to-choose-a-finance-locker-app",
+      "title": "How to Choose a Finance Locker App for Your Mobile Financing Business"
+    },
+    {
+      "route": "/blog/finance-locker-app-for-nbfcs",
+      "file": "blog__finance-locker-app-for-nbfcs",
+      "title": "Finance Locker App for NBFCs: Features, Benefits and Use Cases"
+    },
+    {
+      "route": "/blog/emi-locker-software-for-finance-companies",
+      "file": "blog__emi-locker-software-for-finance-companies",
+      "title": "EMI Locker Software for Finance Companies: 7 Must-Have Features"
+    },
+    {
+      "route": "/blog/phone-emi-overdue-for-30-days",
+      "file": "blog__phone-emi-overdue-for-30-days",
+      "title": "Phone EMI Overdue for 30 Days? Here&#39;s What You Should Know"
+    },
+    {
+      "route": "/blog/emi-paid-but-phone-still-locked",
+      "file": "blog__emi-paid-but-phone-still-locked",
+      "title": "What Happens If a Customer Pays EMI but the Phone Remains Locked?"
+    },
+    {
+      "route": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "file": "blog__what-happens-to-emi-locker-software-after-all-phone-emis-are-paid",
+      "title": "What Happens to EMI Locker Software After All Phone EMIs Are Paid?"
+    },
+    {
+      "route": "/blog/how-to-improve-emi-collection-rates",
+      "file": "blog__how-to-improve-emi-collection-rates",
+      "title": "How to Improve EMI Collection Rates Without Damaging Customer Relationships"
+    },
+    {
+      "route": "/blog/emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "file": "blog__emi-locker-app-not-working-after-android-update-here-s-how-to-fix-it",
+      "title": "EMI Locker App Not Working After Android Update? Here&#39;s How to Fix It"
+    },
+    {
+      "route": "/blog/emi-locker-app-demo-before-buying",
+      "file": "blog__emi-locker-app-demo-before-buying",
+      "title": "EMI Locker App Demo: What Should Retailers Check Before Buying?"
+    },
+    {
+      "route": "/blog/how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "file": "blog__how-to-handle-emi-payment-disputes-between-retailers-and-customers",
+      "title": "How to Handle EMI Payment Disputes Between Retailers and Customers"
+    },
+    {
+      "route": "/blog/emi-locker-software-prevent-duplicate-device-registrations",
+      "file": "blog__emi-locker-software-prevent-duplicate-device-registrations",
+      "title": "Can EMI Locker Software Help Prevent Duplicate Device Registrations?"
+    },
+    {
+      "route": "/blog/can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "file": "blog__can-an-emi-locker-app-stop-working-common-issues-and-solutions",
+      "title": "Can an EMI Locker App Stop Working? Common Issues and Solutions"
+    },
+    {
+      "route": "/blog/emi-locker-app-automatic-phone-lock-missed-payment",
+      "file": "blog__emi-locker-app-automatic-phone-lock-missed-payment",
+      "title": "Can an EMI Locker App Lock a Phone Automatically After a Missed Payment?"
+    },
+    {
+      "route": "/blog/financed-phone-lost-or-stolen-before-emi-completion",
+      "file": "blog__financed-phone-lost-or-stolen-before-emi-completion",
+      "title": "What Happens If a Financed Phone Is Lost or Stolen Before EMI Completion?"
+    },
+    {
+      "route": "/blog/manage-1000-financed-phones-emi-locker-app",
+      "file": "blog__manage-1000-financed-phones-emi-locker-app",
+      "title": "Can You Manage 1,000 Financed Phones with One EMI Locker App?"
+    },
+    {
+      "route": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "file": "blog__can-customers-bypass-emi-phone-lock-software-risks-explained",
+      "title": "Can Customers Bypass EMI Phone Lock Software? Risks Explained"
+    },
+    {
+      "route": "/blog/what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "file": "blog__what-happens-if-a-customer-changes-the-sim-card-in-an-emi-locked-phone",
+      "title": "What Happens If a Customer Changes the SIM Card in an EMI-Locked Phone?"
+    },
+    {
+      "route": "/blog/manage-500-plus-emi-customers",
+      "file": "blog__manage-500-plus-emi-customers",
+      "title": "Is Your Mobile Shop Ready to Manage 500+ EMI Customers?"
+    },
+    {
+      "route": "/blog/online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "file": "blog__online-vs-offline-emi-locker-which-is-better-for-mobile-retailers",
+      "title": "EMI Locker App &amp; Device Management"
+    },
+    {
+      "route": "/blog/what-happens-when-an-emi-locked-phone-goes-offline",
+      "file": "blog__what-happens-when-an-emi-locked-phone-goes-offline",
+      "title": "What Happens When an EMI-Locked Phone Goes Offline?"
+    },
+    {
+      "route": "/blog/are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "file": "blog__are-you-still-using-excel-to-manage-mobile-emi-payments",
+      "title": "Are You Still Using Excel to Manage Mobile EMI Payments?"
+    },
+    {
+      "route": "/blog/why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "file": "blog__why-do-mobile-retailers-struggle-with-emi-payment-collection",
+      "title": "Why Do Mobile Retailers Struggle with EMI Payment Collection?"
+    },
+    {
+      "route": "/blog/free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "file": "blog__free-vs-paid-emi-locker-apps-which-is-right-for-your-business",
+      "title": "Free vs Paid EMI Locker Apps: Which Is Right for Your Business?"
+    },
+    {
+      "route": "/blog/what-if-a-customer-factory-resets-a-financed-phone",
+      "file": "blog__what-if-a-customer-factory-resets-a-financed-phone",
+      "title": "What If a Customer Factory Resets a Financed Phone?"
+    },
+    {
+      "route": "/blog/how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "file": "blog__how-to-simplify-emi-operations-for-a-growing-mobile-retail-business",
+      "title": "How to Simplify EMI Operations for a Growing Mobile Retail Business"
+    },
+    {
+      "route": "/blog/how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "file": "blog__how-to-manage-multiple-mobile-shops-with-one-emi-locker-dashboard",
+      "title": "How to Manage Multiple Mobile Shops with One EMI Locker Dashboard"
+    },
+    {
+      "route": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "file": "blog__what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi",
+      "title": "What Happens If a Customer Disappears After Buying a Phone on EMI?"
+    },
+    {
+      "route": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "file": "blog__emi-collection-software-vs-emi-locker-app-which-one-do-you-need",
+      "title": "EMI Collection Software vs EMI Locker App: Which One Do You Need?"
+    },
+    {
+      "route": "/blog/top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "file": "blog__top-5-mobile-finance-locker-apps-in-india-for-2026-27",
+      "title": "Top 5 Mobile Finance Locker Apps in India for 2026–27"
+    },
+    {
+      "route": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "file": "blog__customers-not-paying-their-phone-emis-here-s-what-retailers-can-do",
+      "title": "Customers Not Paying Their Phone EMIs? Here&#39;s What Retailers Can Do"
+    },
+    {
+      "route": "/blog/can-a-finance-company-legally-lock-your-phone-in-india",
+      "file": "blog__can-a-finance-company-legally-lock-your-phone-in-india",
+      "title": "Can a Finance Company Legally Lock Your Phone in India?"
+    },
+    {
+      "route": "/blog/why-choose-white-label-emi-locker",
+      "file": "blog__why-choose-white-label-emi-locker",
+      "title": "Why Businesses Choose White Label EMI Locker Over Other EMI Lock Apps"
+    },
+    {
+      "route": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "file": "blog__selling-phones-on-emi-here-s-how-to-manage-customers-and-payments",
+      "title": "Selling Phones on EMI? Here&#39;s How to Manage Customers and Payments"
+    },
+    {
+      "route": "/blog/how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "file": "blog__how-finance-locker-software-helps-prevent-emi-fraud-in-india",
+      "title": "How Finance Locker Software Helps Prevent EMI Fraud in India"
+    },
+    {
+      "route": "/blog/how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "file": "blog__how-to-lock-a-financed-phone-for-unpaid-emi-retailer-guide",
+      "title": "How to Lock a Financed Phone for Unpaid EMI: Retailer Guide"
+    },
+    {
+      "route": "/blog/top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "file": "blog__top-3-mobile-device-management-mdm-providers-in-india-2026-27-guide",
+      "title": "Top 3 Mobile Device Management (MDM) Providers in India (2026–27 Guide)"
+    },
+    {
+      "route": "/blog/best-device-lock-app-for-mobile-distributors-in-india",
+      "file": "blog__best-device-lock-app-for-mobile-distributors-in-india",
+      "title": "Best Device Lock App for Mobile Distributors in India"
+    },
+    {
+      "route": "/blog/mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "file": "blog__mobile-device-management-mdm-what-it-is-and-why-businesses-need-it",
+      "title": "Mobile Device Management (MDM): What It Is and Why Businesses Need It"
+    },
+    {
+      "route": "/blog/how-emi-lock-works-for-lenders-and-finance-companies",
+      "file": "blog__how-emi-lock-works-for-lenders-and-finance-companies",
+      "title": "How EMI Lock Works for Lenders and Finance Companies"
+    },
+    {
+      "route": "/blog/emi-phone-lock-software-for-finance-companies-in-india",
+      "file": "blog__emi-phone-lock-software-for-finance-companies-in-india",
+      "title": "EMI Phone Lock Software for Finance Companies in India"
+    },
+    {
+      "route": "/blog/still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "file": "blog__still-chasing-customers-for-emi-payments-use-an-emi-locker-app",
+      "title": "Still Chasing Customers for EMI Payments? Use an EMI Locker App"
+    },
+    {
+      "route": "/blog/best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "file": "blog__best-ways-for-mobile-retailers-to-manage-customers-buying-phones-on-emi",
+      "title": "Best Ways for Mobile Retailers to Manage Customers Buying Phones on EMI"
+    },
+    {
+      "route": "/blog/best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "file": "blog__best-emi-locker-app-in-india-2026-white-label-emi-locker",
+      "title": "Best EMI Locker App in India 2026 | White Label EMI Locker"
+    },
+    {
+      "route": "/blog/white-label-emi-locker-revenue-model-how-it-works",
+      "file": "blog__white-label-emi-locker-revenue-model-how-it-works",
+      "title": "White Label EMI Locker Revenue Model: How It Works"
+    },
+    {
+      "route": "/blog/emi-lock-vs-mdm-whats-the-difference",
+      "file": "blog__emi-lock-vs-mdm-whats-the-difference",
+      "title": "EMI Lock vs MDM: What&#39;s the Difference?"
+    },
+    {
+      "route": "/blog/how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "file": "blog__how-to-unlock-an-emi-locked-phone-safely-step-by-step-guide",
+      "title": "How to Unlock an EMI-Locked Phone Safely: Step-by-Step Guide"
+    },
+    {
+      "route": "/blog/top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "file": "blog__top-5-emi-recovery-apps-for-mobile-retailers-in-india-2026",
+      "title": "Top 5 EMI Recovery Apps for Mobile Retailers in India (2026)"
+    },
+    {
+      "route": "/blog/emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "file": "blog__emi-locker-app-vs-mobile-emi-locker-app-vs-emi-locker-software-are-they-the-same",
+      "title": "EMI Locker App vs Mobile EMI Locker App vs EMI Locker Software: Are They the Same?"
+    },
+    {
+      "route": "/blog/how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "file": "blog__how-to-grow-your-business-using-a-mobile-emi-lock-solution",
+      "title": "How to Grow Your Business Using a Mobile EMI Lock Solution?"
+    },
+    {
+      "route": "/blog/launch-your-own-emi-locker-app-with-unlimited-keys",
+      "file": "blog__launch-your-own-emi-locker-app-with-unlimited-keys",
+      "title": "Launch Your Own EMI Locker App with Unlimited Keys"
+    },
+    {
+      "route": "/blog/how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "file": "blog__how-emi-collection-software-helps-small-mobile-retailers-in-india",
+      "title": "How EMI Collection Software Helps Small Mobile Retailers in India"
+    },
+    {
+      "route": "/blog/can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "file": "blog__can-an-emi-locker-app-work-without-internet-how-offline-emi-locker-works",
+      "title": "Can an EMI Locker App Work Without Internet? How Offline EMI Locker Works"
+    },
+    {
+      "route": "/blog/what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "file": "blog__what-happens-if-you-don-t-pay-phone-emi-complete-guide-to-payment-recovery-and-device-locking",
+      "title": "What Happens If You Don’t Pay Phone EMI? Complete Guide to Payment Recovery and Device Locking"
+    },
+    {
+      "route": "/blog/emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "file": "blog__emi-locker-app-vs-traditional-recovery-methods-which-is-better-for-financed-devices",
+      "title": "EMI Locker App vs Traditional Recovery Methods: Which Is Better for Financed Devices?"
+    },
+    {
+      "route": "/blog/what-features-should-a-good-mobile-emi-locker-have",
+      "file": "blog__what-features-should-a-good-mobile-emi-locker-have",
+      "title": "What Features Should a Good Mobile EMI Locker Have?"
+    },
+    {
+      "route": "/blog/top-5-white-label-emi-locker-software-solutions-in-india",
+      "file": "blog__top-5-white-label-emi-locker-software-solutions-in-india",
+      "title": "Top 5 White Label EMI Locker Software Solutions in India"
+    },
+    {
+      "route": "/blog/custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "file": "blog__custom-emi-locker-app-vs-white-label-which-should-you-choose",
+      "title": "Custom EMI Locker App vs White Label: Which Should You Choose? | White Label EMI Locker Blog"
+    },
+    {
+      "route": "/blog/emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "file": "blog__emi-locker-app-development-build-your-own-branded-emi-locking-solution",
+      "title": "EMI Locker App Development: Build Your Own Branded EMI Locking Solution"
+    },
+    {
+      "route": "/blog/what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "file": "blog__what-is-an-emi-locker-app-and-why-is-it-essential-for-mobile-retailers-today",
+      "title": "What Is an EMI Locker App and Why Is It Essential for Mobile Retailers Today?"
+    },
+    {
+      "route": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "file": "blog__custom-emi-device-lock-app-development-for-nbfcs-and-retailers",
+      "title": "Custom EMI Device Lock App Development for NBFCs and Retailers"
+    },
+    {
+      "route": "/blog/emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "file": "blog__emi-locker-for-android-ios-reduce-emi-defaults-and-improve-recovery",
+      "title": "EMI Locker for Android &amp; iOS: Reduce EMI Defaults and Improve Recovery"
+    },
+    {
+      "route": "/blog/best-emi-locker-app-for-retailers-in-india-2026",
+      "file": "blog__best-emi-locker-app-for-retailers-in-india-2026",
+      "title": "Optimized Blog SEO Title (Audit Test)"
+    },
+    {
+      "route": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing",
+      "file": "blog__white-label-emi-locker-software-mobile-retailers-device-financing",
+      "title": "Optimized Blog SEO Title (Audit Test)"
+    },
+    {
+      "route": "/blog/white-label-emi-locker-app-development-how-it-works",
+      "file": "blog__white-label-emi-locker-app-development-how-it-works",
+      "title": "White Label EMI Locker App Development: How It Works | White Label EMI Locker Blog"
+    },
+    {
+      "route": "/blog/why-emi-locker-apps-essential-businesses",
+      "file": "blog__why-emi-locker-apps-essential-businesses",
+      "title": "Why EMI Locker Apps Are Essential Today Businesses"
+    },
+    {
+      "route": "/blog/emi-locker-app-revenue-model-explained",
+      "file": "blog__emi-locker-app-revenue-model-explained",
+      "title": "EMI Locker App Revenue Model Explained Clearly | White Label EMI Locker Blog"
+    },
+    {
+      "route": "/blog/who-uses-emi-locker-apps-real-business",
+      "file": "blog__who-uses-emi-locker-apps-real-business",
+      "title": "Who Uses EMI Locker Apps in Real Business Operations"
+    },
+    {
+      "route": "/blog/emi-locker-app-business-growth-india",
+      "file": "blog__emi-locker-app-business-growth-india",
+      "title": "EMI Locker App Business Growth in India Market"
+    },
+    {
+      "route": "/blog/top-5-white-label-emi-locker-software-solutions-in-india/",
+      "file": "blog__top-5-white-label-emi-locker-software-solutions-in-india__",
+      "title": "Top 5 White Label EMI Locker Software Solutions in India"
+    },
+    {
+      "route": "/blog/white-label-emi-locker-revenue-model-how-it-works/",
+      "file": "blog__white-label-emi-locker-revenue-model-how-it-works__",
+      "title": "White Label EMI Locker Revenue Model: How It Works"
+    },
+    {
+      "route": "/blog/custom-emi-device-lock-app-development-for-nbfcs-and-retailers/",
+      "file": "blog__custom-emi-device-lock-app-development-for-nbfcs-and-retailers__",
+      "title": "Custom EMI Device Lock App Development for NBFCs and Retailers"
+    },
+    {
+      "route": "/blog/what-happens-to-emi-locker-software-after-all-phone-emis-are-paid/",
+      "file": "blog__what-happens-to-emi-locker-software-after-all-phone-emis-are-paid__",
+      "title": "What Happens to EMI Locker Software After All Phone EMIs Are Paid?"
+    },
+    {
+      "route": "/blog/customers-not-paying-their-phone-emis-here-s-what-retailers-can-do/",
+      "file": "blog__customers-not-paying-their-phone-emis-here-s-what-retailers-can-do__",
+      "title": "Customers Not Paying Their Phone EMIs? Here&#39;s What Retailers Can Do"
+    },
+    {
+      "route": "/blog/what-if-a-customer-factory-resets-a-financed-phone/",
+      "file": "blog__what-if-a-customer-factory-resets-a-financed-phone__",
+      "title": "What If a Customer Factory Resets a Financed Phone?"
+    },
+    {
+      "route": "/blog/what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi/",
+      "file": "blog__what-happens-if-a-customer-disappears-after-buying-a-phone-on-emi__",
+      "title": "What Happens If a Customer Disappears After Buying a Phone on EMI?"
+    },
+    {
+      "route": "/blog/emi-collection-software-vs-emi-locker-app-which-one-do-you-need/",
+      "file": "blog__emi-collection-software-vs-emi-locker-app-which-one-do-you-need__",
+      "title": "EMI Collection Software vs EMI Locker App: Which One Do You Need?"
+    },
+    {
+      "route": "/blog/manage-1000-financed-phones-emi-locker-app/",
+      "file": "blog__manage-1000-financed-phones-emi-locker-app__",
+      "title": "Can You Manage 1,000 Financed Phones with One EMI Locker App?"
+    },
+    {
+      "route": "/blog/can-customers-bypass-emi-phone-lock-software-risks-explained/",
+      "file": "blog__can-customers-bypass-emi-phone-lock-software-risks-explained__",
+      "title": "Can Customers Bypass EMI Phone Lock Software? Risks Explained"
+    },
+    {
+      "route": "/blog/white-label-emi-locker-software-mobile-retailers-device-financing/",
+      "file": "blog__white-label-emi-locker-software-mobile-retailers-device-financing__",
+      "title": "Optimized Blog SEO Title (Audit Test)"
+    },
+    {
+      "route": "/blog/best-emi-locker-app-for-retailers-in-india-2026/",
+      "file": "blog__best-emi-locker-app-for-retailers-in-india-2026__",
+      "title": "Optimized Blog SEO Title (Audit Test)"
+    },
+    {
+      "route": "/blog/what-happens-when-an-emi-locked-phone-goes-offline/",
+      "file": "blog__what-happens-when-an-emi-locked-phone-goes-offline__",
+      "title": "What Happens When an EMI-Locked Phone Goes Offline?"
+    },
+    {
+      "route": "/blog/selling-phones-on-emi-here-s-how-to-manage-customers-and-payments/",
+      "file": "blog__selling-phones-on-emi-here-s-how-to-manage-customers-and-payments__",
+      "title": "Selling Phones on EMI? Here&#39;s How to Manage Customers and Payments"
+    }
+  ],
+  "assets": [
+    "/assets/why-choose-us.webp",
+    "/assets/bootstrap.min.css",
+    "/assets/plugin.min.css",
+    "/assets/all.min.css",
+    "/assets/css2",
+    "/assets/style.css",
+    "/assets/responsive.css",
+    "/assets/darkmode.css",
+    "/assets/slick.min.css",
+    "/assets/slick-theme.min.css",
+    "/assets/index-BiIw32uw.css",
+    "/assets/Mobile-EMI-Locker.svg",
+    "/assets/more-icon.webp",
+    "/assets/Distributor-App-Features.webp",
+    "/assets/Retailer-App-Features.webp",
+    "/assets/Customer1-App-Features.webp",
+    "/assets/admin-panel-App-Features.webp",
+    "/assets/galgotias-university-logo.webp",
+    "/assets/Franchizo-Logo.webp",
+    "/assets/idcindia.webp",
+    "/assets/astroswamig-logo.webp",
+    "/assets/caregenex-logo.webp",
+    "/assets/satvacart-logo.webp",
+    "/assets/Indolite-logo.webp",
+    "/assets/URBO-sKOOn-logo.webp",
+    "/assets/aap-ka-bazar-logo.webp",
+    "/assets/ordrio-logo.webp",
+    "/assets/upschindimedium.webp",
+    "/assets/thevasa-logo.webp",
+    "/assets/mirrawluxe.webp",
+    "/assets/assetsm0.webp",
+    "/assets/AM-Realty-Solutions.webp",
+    "/assets/RocketPay.webp",
+    "/assets/Gorkha-App.webp",
+    "/assets/Brilliant-App.webp",
+    "/assets/Tiger-EMI-App.webp",
+    "/cms-media/0859d587-2dc4-4f55-901b-ba8424974a22.png",
+    "/cms-media/d0d7c894-f101-46ff-aacb-acb79310fc84.png",
+    "/cms-media/443954c9-4ff6-4624-972f-89f00c1557d2.png",
+    "/cms-media/d9fc0ce0-af4b-4733-a59f-e464d6064904.png",
+    "/assets/home-icon.webp",
+    "/assets/it-service-icon.webp",
+    "/assets/Solution-icon.webp",
+    "/assets/about-icon.webp",
+    "/assets/contact-icon.webp",
+    "/assets/Aditya-Gupta-Noida-photo.webp",
+    "/assets/whatsapp.webp",
+    "/assets/why-choose-us-640.webp",
+    "/assets/Distributer-App-icon.webp",
+    "/assets/Reatiler-App-icon.webp",
+    "/assets/Distributor-Retailer-Web-Panels-icon.webp",
+    "/assets/Customer-App-icon.webp",
+    "/assets/business-website-icon.webp",
+    "/assets/Admin-Panel-icon.webp",
+    "/assets/Our-Mission.webp",
+    "/assets/Our-Vision.webp",
+    "/assets/aditya-gupta-founder-and-ceo-of-devolyt.webp",
+    "/assets/Mobi-Shield-App.svg",
+    "/assets/Reptile-EMI-Security-Plus.svg",
+    "/assets/EMI-Trackon.svg",
+    "/assets/Flato-Emi-Locker.svg",
+    "/assets/Emi-Sathi.svg",
+    "/assets/D-SuperKey.svg",
+    "/assets/REFAB.svg",
+    "/assets/Phone-Shield.svg",
+    "/assets/Smart-Mobile-Finance.svg",
+    "/assets/EMI-Safe-App.svg",
+    "/assets/Secure-EMI-Alpha.svg",
+    "/assets/Track-EMI.svg",
+    "/assets/EMI-Safe-Guard.svg",
+    "/assets/TSUI-Finance-Locker.svg",
+    "/assets/LockPro.svg",
+    "/assets/FARMIN-EMI-LOCKER.svg",
+    "/assets/Leo-EMI-Locker.svg",
+    "/assets/Safe-Super-Key.svg",
+    "/assets/Suraksha-EMI-App.svg",
+    "/assets/BDS-EMI-Locker.svg",
+    "/assets/EMI-Monster.svg",
+    "/assets/InstenLock-EMI-Locker.svg",
+    "/assets/Secure-EMI.svg",
+    "/assets/financeplus.svg",
+    "/assets/Sarthi-Antitheft-Mobile-Tracker-logo.svg",
+    "/assets/Absolute-logo.svg",
+    "/assets/mcr-pro-locker-logo.svg",
+    "/assets/EMI-Key-Lock-logo.svg",
+    "/assets/KVS-Locker-logo.svg",
+    "/cms-media/4cacf63a-83ce-4daa-9cc1-519927a41c63.png",
+    "/cms-media/a768d12e-4af2-4360-87cb-ed7b4872fca9.png",
+    "/cms-media/60c4c709-15b4-46b5-be2e-0b1f4d2cdd3e.png",
+    "/cms-media/8f47881f-78d4-4360-8fd9-73d2abf7547b.png",
+    "/cms-media/2e445cd6-b9ea-4c2d-9af6-b68eea1ef396.png",
+    "/cms-media/1eab5f81-b5ed-49a1-8837-4b803eed4316.png",
+    "/cms-media/97639a1c-d5fe-4988-8052-be94cdd57d52.png",
+    "/cms-media/5c2460ad-37ca-4af0-9ca8-e4e45047e2e6.png",
+    "/cms-media/e1e7c666-5968-4327-82e6-0bcc3d83c653.png",
+    "/cms-media/1fa1db70-88bc-46be-9db9-e33c013c3d8d.png",
+    "/cms-media/ed6a381f-942d-4cc4-a84f-1dfb53b48f38.png",
+    "/cms-media/affdced4-9326-407f-8967-8259cf215687.png",
+    "/cms-media/9efe59dd-8b22-4e83-9e56-7c6ac954a875.png",
+    "/cms-media/be2e3478-14d2-436f-a433-d593d52dc8b0.png",
+    "/cms-media/90a3ab9d-be0a-4eac-a9af-6c0fe0063598.png",
+    "/cms-media/17cb8339-cc67-41e4-91a8-f674b5d20978.png",
+    "/cms-media/c93a8a65-00ce-4549-9006-01f040bbcd91.png",
+    "/cms-media/c00263c5-41f2-4836-8987-1d2d09088a4b.png",
+    "/cms-media/42cfeac0-10d9-4f57-b470-334296516e83.png",
+    "/cms-media/cb82690d-e57b-423a-ae7c-d7cd1d5a66c6.png",
+    "/cms-media/3cfb8ad1-875e-4231-90c7-6974544d959c.png",
+    "/cms-media/1e7ea80b-76c4-4897-aaba-72e07fdac111.png",
+    "/cms-media/7451e4d9-ec02-4b4d-af34-065af536d2b5.png",
+    "/cms-media/6ab09cd7-73f9-441a-93cc-2c9fa545a8e1.png",
+    "/cms-media/7f63a648-2db5-443d-a8a9-55c334a1b2f0.png",
+    "/cms-media/ea9c9449-102b-47ee-b32b-d1d012be600d.png",
+    "/cms-media/42777a4c-bc22-47a9-87dc-f5f157ced554.png",
+    "/cms-media/2cfcfbed-c001-43e7-b1d0-dbc3978669dd.png",
+    "/cms-media/c47e5fbe-ca7b-4ac3-a685-13b82de97935.png",
+    "/cms-media/e621819c-e14a-421a-bb56-33a89d7d6b2d.png",
+    "/cms-media/098d8435-2ca4-4162-9dac-d5b534a7be24.png",
+    "/cms-media/01dec70b-7a71-4bbe-b0d7-19ea68197b4e.png",
+    "/cms-media/69f9a19e-f5fc-469b-af10-0b82364c46cf.png",
+    "/cms-media/64a75ebd-b9c3-441e-ba51-5d87d26084be.png",
+    "/cms-media/fd49eefd-4897-4922-a511-a221a15d7f01.png",
+    "/cms-media/75cd80f4-5405-4c7e-94c3-d18065520dcd.png",
+    "/cms-media/f59bd0f9-ef35-4729-adc7-9d849a4500b8.png",
+    "/cms-media/0a0d68b7-28f5-4095-9917-cbfc5432631f.png",
+    "/cms-media/8ca6821d-fff1-4d82-8fd2-8a5b705139ce.png",
+    "/cms-media/12fbb258-ef06-4213-a449-8a2f81bb33c3.png",
+    "/cms-media/cca00c1b-aa9e-44a6-b726-3d19f97d5997.png",
+    "/cms-media/e8051873-191a-4f52-854f-7f9cd708aa61.png",
+    "/cms-media/7da8ace2-3ce2-46e3-ac30-c426767fb7ab.png",
+    "/cms-media/8506a6a8-2a83-498c-9522-8d8215b27985.png",
+    "/cms-media/43368650-b460-497d-800a-6af0bf465f64.png",
+    "/cms-media/9e93076e-6ee3-474c-a44b-1633e51505f6.png",
+    "/cms-media/d3add50d-5e18-4bd1-aa58-e12760e98734.png",
+    "/cms-media/483735f9-2e18-42ff-a634-ee248000699c.png",
+    "/cms-media/30cd0fe8-0ae9-4308-8fb0-a7cc6aef146e.png",
+    "/cms-media/24b7557e-b1de-4656-a712-cbdd54c8e42d.png",
+    "/cms-media/8847b7dc-422e-4c7f-b432-b491d52bb6dc.png",
+    "/cms-media/3050b75c-f9b9-41bc-ab9c-be89ec36a09a.png",
+    "/cms-media/5efa9a1b-c3ff-45ff-abd4-c0355c13a029.png",
+    "/cms-media/25f7bc6c-74c6-45ca-9b13-8b286a64633b.png",
+    "/cms-media/78d27c8c-e498-4ab3-af73-65f12c789e3f.png",
+    "/cms-media/2bc880a9-e062-48d2-b827-3e3cc363f0aa.jpg",
+    "/assets/EMI-Locker-App-Development-Build-Your-Own-Branded-EMI-Locking-Solution.webp",
+    "/assets/What-Is-an-EMI-Locker-App-and-Why-Is-It-Essential-for-Mobile-Retailers-Today.webp",
+    "/assets/Custom-EMI-Device-Lock-App-Development-for-NBFCs-and-Retailers.webp",
+    "/assets/EMI-Locker-for-Android-iOS-Reduce-EMI-Defaults-and-Improve-Recovery.webp",
+    "/assets/Best-EMI-Locker-App-for-Retailers-in-India-2026.webp",
+    "/assets/White-Label-EMI-Locker-Software-for-Mobile-Retailers-Device-Financing.webp",
+    "/assets/White-Label-EMI-Locker-App-Development-How-It-Works.webp",
+    "/assets/Why-EMI-Locker-Apps-Are-Essential-Today-Businesses-image.webp",
+    "/assets/EMI-Locker-App-Revenue-Model-Explained-Clearly.webp",
+    "/assets/Who-Uses-EMI-Locker-Apps-in-Real-Business-Operations.webp",
+    "/assets/EMI-Locker-App-Business-Growth-in-India-Market.webp",
+    "/assets/owl.video.play.png",
+    "/webfonts/fa-brands-400.eot",
+    "/webfonts/fa-brands-400.woff2",
+    "/webfonts/fa-brands-400.woff",
+    "/webfonts/fa-brands-400.ttf",
+    "/webfonts/fa-brands-400.svg",
+    "/webfonts/fa-regular-400.eot",
+    "/webfonts/fa-regular-400.woff2",
+    "/webfonts/fa-regular-400.woff",
+    "/webfonts/fa-regular-400.ttf",
+    "/webfonts/fa-regular-400.svg",
+    "/webfonts/fa-solid-900.eot",
+    "/webfonts/fa-solid-900.woff2",
+    "/webfonts/fa-solid-900.woff",
+    "/webfonts/fa-solid-900.ttf",
+    "/webfonts/fa-solid-900.svg",
+    "/images/shape/shape-12.svg",
+    "/images/hero/banner-shap-2.png",
+    "/images/shape/dot_bg.png",
+    "/images/shape/shape-1.svg",
+    "/images/shape/shape-2.svg",
+    "/images/shape/dot-shape.png",
+    "/images/shape/shape-7.svg",
+    "/images/service/service-img-1.png",
+    "/images/service/service-img-2.png",
+    "/images/service/service-img-3.png",
+    "/images/service/service-img-4.png",
+    "/images/shape/dot-pattern.png",
+    "/images/shape/shape-9.svg",
+    "/images/icons/up-arrow.svg",
+    "/images/shape/shape-1.png",
+    "/images/shape/shape-2.png",
+    "/images/banner/banner-shap-2.png",
+    "/images/banner/2.jpg",
+    "/images/banner/5.jpg",
+    "/images/banner/6.jpg",
+    "/images/banner/7.jpg",
+    "/images/banner/4.jpg",
+    "/images/icons/404.svg",
+    "/images/shape/hero-shape.svg",
+    "/images/hero/bg-gradient.jpg",
+    "/images/shape/bg-light2.png",
+    "/images/shape/wave-bg.png",
+    "/images/hero/wave-hero.svg",
+    "/images/shape/bg-rectangles-.png",
+    "/images/icons/sun.svg",
+    "/images/icons/moon.svg",
+    "/images/shape/bg-glass.jpg",
+    "/images/shape/tt-work-bg.jpg",
+    "/images/shape/shape-f.png",
+    "/images/shape/stars.svg",
+    "/images/shape/bg-gradient.jpg",
+    "/images/reshot.svg",
+    "/images/left-solid.svg",
+    "/images/right-solid.svg",
+    "/images/dot-icon.png",
+    "/images/home/bg-banner.png",
+    "/img/Checkmark.svg",
+    "/images/hero/freelancer.png",
+    "/images/hero/wave-hero-dark.svg",
+    "/assets/ajax-loader.gif",
+    "/assets/fonts/slick.eot",
+    "/assets/fonts/slick.woff",
+    "/assets/fonts/slick.ttf",
+    "/assets/fonts/slick.svg",
+    "/assets/icons/up-arrow.svg"
+  ]
+}

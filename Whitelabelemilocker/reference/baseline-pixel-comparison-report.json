@@ -1,0 +1,135 @@
+{
+  "note": "Pixel differences include animation phase, image loading, live content changes, and antialiasing. These metrics do not certify pixel-perfect equivalence.",
+  "results": [
+    {
+      "file": "about-us-1440-reference.png",
+      "changedPixelsPercent": 3.17,
+      "meanChannelDifference": 3.364
+    },
+    {
+      "file": "about-us-390-reference.png",
+      "changedPixelsPercent": 5.71,
+      "meanChannelDifference": 4.733
+    },
+    {
+      "file": "acceptable-use-policy-1440-reference.png",
+      "changedPixelsPercent": 12.28,
+      "meanChannelDifference": 13.726
+    },
+    {
+      "file": "acceptable-use-policy-390-reference.png",
+      "changedPixelsPercent": 10.12,
+      "meanChannelDifference": 8.602
+    },
+    {
+      "file": "business-case-studies-1440-reference.png",
+      "changedPixelsPercent": 26.71,
+      "meanChannelDifference": 18.959
+    },
+    {
+      "file": "business-case-studies-390-reference.png",
+      "changedPixelsPercent": 3.8,
+      "meanChannelDifference": 3.546
+    },
+    {
+      "file": "contact-us-1440-reference.png",
+      "changedPixelsPercent": 2.56,
+      "meanChannelDifference": 2.451
+    },
+    {
+      "file": "contact-us-390-reference.png",
+      "changedPixelsPercent": 6.41,
+      "meanChannelDifference": 4.775
+    },
+    {
+      "file": "disclaimer-1440-reference.png",
+      "changedPixelsPercent": 10.93,
+      "meanChannelDifference": 12.266
+    },
+    {
+      "file": "disclaimer-390-reference.png",
+      "changedPixelsPercent": 11.17,
+      "meanChannelDifference": 9.439
+    },
+    {
+      "file": "faqs-1440-reference.png",
+      "changedPixelsPercent": 2.77,
+      "meanChannelDifference": 1.976
+    },
+    {
+      "file": "faqs-390-reference.png",
+      "changedPixelsPercent": 4.65,
+      "meanChannelDifference": 2.947
+    },
+    {
+      "file": "home-1440-reference.png",
+      "changedPixelsPercent": 3.26,
+      "meanChannelDifference": 4.099
+    },
+    {
+      "file": "home-390-reference.png",
+      "changedPixelsPercent": 0,
+      "meanChannelDifference": 0.417
+    },
+    {
+      "file": "mission-vision-1440-reference.png",
+      "changedPixelsPercent": 34.16,
+      "meanChannelDifference": 13.229
+    },
+    {
+      "file": "mission-vision-390-reference.png",
+      "changedPixelsPercent": 55.88,
+      "meanChannelDifference": 18.024
+    },
+    {
+      "file": "premium-clients-1440-reference.png",
+      "changedPixelsPercent": 0.22,
+      "meanChannelDifference": 0.256
+    },
+    {
+      "file": "premium-clients-390-reference.png",
+      "changedPixelsPercent": 0.44,
+      "meanChannelDifference": 0.223
+    },
+    {
+      "file": "pricing-1440-reference.png",
+      "changedPixelsPercent": 3.38,
+      "meanChannelDifference": 3.241
+    },
+    {
+      "file": "pricing-390-reference.png",
+      "changedPixelsPercent": 4.91,
+      "meanChannelDifference": 4.147
+    },
+    {
+      "file": "privacy-policy-1440-reference.png",
+      "changedPixelsPercent": 10.15,
+      "meanChannelDifference": 11.577
+    },
+    {
+      "file": "terms-and-conditions-1440-reference.png",
+      "changedPixelsPercent": 9.95,
+      "meanChannelDifference": 10.935
+    },
+    {
+      "file": "terms-and-conditions-390-reference.png",
+      "changedPixelsPercent": 8.28,
+      "meanChannelDifference": 6.504
+    },
+    {
+      "file": "white-label-emi-locker-1440-reference.png",
+      "changedPixelsPercent": 2.85,
+      "meanChannelDifference": 3.681
+    },
+    {
+      "file": "white-label-emi-locker-390-reference.png",
+      "changedPixelsPercent": 0,
+      "meanChannelDifference": 0.525
+    },
+    {
+      "file": "why-choose-us-1440-reference.png",
+      "changedPixelsPercent": 4.41,
+      "meanChannelDifference": 4.803
+    }
+  ]
+}

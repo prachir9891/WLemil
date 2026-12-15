@@ -1,0 +1,584 @@
+{
+  "widths": [
+    320,
+    768,
+    1024
+  ],
+  "pageCount": 15,
+  "checks": 45,
+  "errors": [],
+  "issues": [
+    {
+      "path": "/contact-us",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [
+        {
+          "tag": "DIV",
+          "class": "badge reveal show",
+          "width": 375,
+          "text": "Direct contact • Fast response • White Label EMI Locker"
+        }
+      ],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [
+        {
+          "tag": "NAV",
+          "class": "toc",
+          "width": 311,
+          "text": "Table of Contents1. Overview2. No Legal / Financial Adv"
+        },
+        {
+          "tag": "MAIN",
+          "class": "content",
+          "width": 311,
+          "text": "1. OverviewThis Disclaimer sets out certain legal and p"
+        }
+      ],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [
+        {
+          "tag": "NAV",
+          "class": "toc",
+          "width": 460,
+          "text": "Table of Contents1. Overview & Scope2. Permitted Use3. "
+        },
+        {
+          "tag": "H6",
+          "class": "",
+          "width": 422,
+          "text": "Table of Contents"
+        },
+        {
+          "tag": "UL",
+          "class": "",
+          "width": 422,
+          "text": "1. Overview & Scope2. Permitted Use3. Prohibited Activi"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "1. Overview & Scope"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "2. Permitted Use"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "3. Prohibited Activities"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "4. Security Obligations"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "5. Data & Privacy"
+        }
+      ],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    }
+  ],
+  "results": [
+    {
+      "path": "/",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/white-label-emi-locker",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/pricing",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/pricing",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/pricing",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/faqs",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/faqs",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/faqs",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/about-us",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/about-us",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/about-us",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/mission-vision",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/mission-vision",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/mission-vision",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/why-choose-us",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/contact-us",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [
+        {
+          "tag": "DIV",
+          "class": "badge reveal show",
+          "width": 375,
+          "text": "Direct contact • Fast response • White Label EMI Locker"
+        }
+      ],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/contact-us",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/contact-us",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/premium-clients",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/premium-clients",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/premium-clients",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/business-case-studies",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/blog",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [
+        {
+          "tag": "NAV",
+          "class": "toc",
+          "width": 311,
+          "text": "Table of Contents1. Overview2. No Legal / Financial Adv"
+        },
+        {
+          "tag": "MAIN",
+          "class": "content",
+          "width": 311,
+          "text": "1. OverviewThis Disclaimer sets out certain legal and p"
+        }
+      ],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/disclaimer",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [
+        {
+          "tag": "NAV",
+          "class": "toc",
+          "width": 460,
+          "text": "Table of Contents1. Overview & Scope2. Permitted Use3. "
+        },
+        {
+          "tag": "H6",
+          "class": "",
+          "width": 422,
+          "text": "Table of Contents"
+        },
+        {
+          "tag": "UL",
+          "class": "",
+          "width": 422,
+          "text": "1. Overview & Scope2. Permitted Use3. Prohibited Activi"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "1. Overview & Scope"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "2. Permitted Use"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "3. Prohibited Activities"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "4. Security Obligations"
+        },
+        {
+          "tag": "LI",
+          "class": "",
+          "width": 422,
+          "text": "5. Data & Privacy"
+        }
+      ],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/privacy-policy",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    }
+  ]
+}

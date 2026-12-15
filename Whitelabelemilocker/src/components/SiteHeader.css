@@ -1,0 +1,47 @@
+/* Match the reference header while keeping dropdown visibility in React. */
+.main-header .about-us > .dropdown-menu {
+  inset: 100% 0 auto auto;
+  padding: 0;
+  margin: 0;
+  width: 186.25px;
+  min-width: 10rem;
+}
+
+.main-header .about-us .dropdown-menu {
+  display: none;
+  border: 1px solid #ddd;
+  border-radius: 0 0 8px 8px;
+}
+
+.main-header .about-us .dropdown-menu.show {
+  display: block;
+}
+
+.main-header .submenu2 > .dropdown-menu.sbmnu {
+  top: -8px;
+  right: 160px;
+  left: auto;
+  width: 226.25px;
+  min-width: 10rem;
+  margin: 0;
+  padding: 0;
+}
+
+.main-header .about-us .dropdown-item {
+  padding: 10px 15px;
+  color: #0a2233;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1;
+}
+
+.main-header .about-us .dropdown-item:hover,
+.main-header .about-us .dropdown-item:focus-visible {
+  color: #fff;
+  background-color: #082b62;
+}
+
+.main-header a:focus-visible {
+  outline: 2px solid #0c53d8;
+  outline-offset: 2px;
+}

@@ -1,0 +1,15 @@
+{
+  "checks": [
+    "Homepage renders with local fonts",
+    "Incorrect captcha is rejected",
+    "Callback request saves through the API",
+    "FAQ expands",
+    "Case study summary dialog opens and closes",
+    "Contact details copy to clipboard",
+    "Mobile page has no horizontal overflow",
+    "Mobile menu opens and Escape closes it",
+    "No browser runtime errors"
+  ],
+  "errors": [],
+  "passed": true
+}

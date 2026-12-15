@@ -1,0 +1,29 @@
+import dotenv from 'dotenv'
+import { resolve } from 'node:path'
+import { fileURLToPath } from 'node:url'
+
+const backendDir = fileURLToPath(new URL('../../', import.meta.url))
+
+dotenv.config({ path: resolve(backendDir, '.env') })
+
+export const env = {
+  nodeEnv: process.env.NODE_ENV || 'development',
+  port: Number(process.env.BACKEND_PORT || process.env.PORT || 3019),
+  host: process.env.HOST || '127.0.0.1',
+  mongoUri: process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/wlemiladmin',
+  websiteDbName: process.env.WEBSITE_DB_NAME || 'wlemilwebsite',
+  useMemoryStore: process.env.AUTH_STORE === 'memory',
+  fallbackRecordsPath: resolve(backendDir, process.env.FALLBACK_RECORDS_PATH || 'data/fallback-records.json'),
+  uploadsDir: resolve(backendDir, process.env.UPLOADS_DIR || 'uploads'),
+  redisUrl: process.env.REDIS_URL || '',
+  corsOrigin: process.env.CORS_ORIGIN ||
+    'http://127.0.0.1:5173,http://localhost:5173,http://127.0.0.1:5188,http://localhost:5188',
+  jwtSecret: process.env.JWT_SECRET || 'change-this-admin-secret-in-production',
+  setupToken: process.env.EMI_SETUP_TOKEN || '',
+  defaultAdminName: process.env.DEFAULT_ADMIN_NAME || 'Super Admin',
+  defaultAdminEmail: process.env.DEFAULT_ADMIN_EMAIL || '',
+  defaultAdminPassword: process.env.DEFAULT_ADMIN_PASSWORD || '',
+  sessionCookie: 'emi_admin_session',
+  csrfCookie: 'emi_admin_csrf',
+  sessionTtlMs: 7 * 24 * 60 * 60 * 1000,
+}

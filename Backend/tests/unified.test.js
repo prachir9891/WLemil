@@ -1,0 +1,499 @@
+import assert from 'node:assert/strict'
+import { mkdtempSync, rmSync } from 'node:fs'
+import { tmpdir } from 'node:os'
+import { join } from 'node:path'
+import { after, before, describe, it } from 'node:test'
+
+const tempDir = mkdtempSync(join(tmpdir(), 'wlemil-unified-test-'))
+process.env.NODE_ENV = 'test'
+process.env.DATA_STORE_PATH = join(tempDir, 'fallback-records.json')
+process.env.UPLOADS_DIR = join(tempDir, 'uploads')
+process.env.DEFAULT_ADMIN_EMAIL = 'admin@mobileemilocker.com'
+process.env.DEFAULT_ADMIN_PASSWORD = 'Admin@123456'
+process.env.DEFAULT_ADMIN_NAME = 'Super Admin'
+
+const { default: app } = await import('../src/app.js')
+const { ensureDefaultAdmin } = await import('../src/services/admin/auth.service.js')
+const { ensureMemoryCmsSeed, ensureMemoryDefaultAdmin, resetMemoryStore } = await import(
+  '../src/utils/memoryStore.js'
+)
+
+let server = null
+let baseUrl = ''
+
+// Tiny valid 1x1 transparent PNG
+const TINY_PNG_DATA_URL =
+  'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII='
+
+class CookieJar {
+  constructor() {
+    this.cookies = new Map()
+  }
+
+  capture(res) {
+    const rawCookies = typeof res.headers.getSetCookie === 'function' ? res.headers.getSetCookie() : []
+    for (const raw of rawCookies) {
+      const [pair] = raw.split(';')
+      const eq = pair.indexOf('=')
+      if (eq < 0) continue
+      const name = pair.slice(0, eq).trim()
+      const value = pair.slice(eq + 1).trim()
+      if (!value) this.cookies.delete(name)
+      else this.cookies.set(name, value)
+    }
+  }
+
+  header() {
+    return Array.from(this.cookies.entries())
+      .map(([k, v]) => `${k}=${v}`)
+      .join('; ')
+  }
+
+  get(name) {
+    return this.cookies.get(name) || ''
+  }
+}
+
+async function api(path, { method = 'GET', body, jar, headers = {} } = {}) {
+  const reqHeaders = { ...headers }
+  if (jar) {
+    const cookieHeader = jar.header()
+    if (cookieHeader) reqHeaders.Cookie = cookieHeader
+    const csrf = jar.get('emi_admin_csrf')
+    if (csrf && !reqHeaders['X-CSRF-Token'] && !['GET', 'HEAD', 'OPTIONS'].includes(method)) {
+      reqHeaders['X-CSRF-Token'] = decodeURIComponent(csrf)
+    }
+  }
+  if (body !== undefined && !reqHeaders['Content-Type']) {
+    reqHeaders['Content-Type'] = 'application/json'
+  }
+  const res = await fetch(`${baseUrl}${path}`, {
+    method,
+    headers: reqHeaders,
+    body: body === undefined ? undefined : typeof body === 'string' ? body : JSON.stringify(body),
+  })
+  if (jar) jar.capture(res)
+  const contentType = res.headers.get('content-type') || ''
+  const data = contentType.includes('application/json') ? await res.json() : await res.text()
+  return { status: res.status, headers: res.headers, data }
+}
+
+async function loginWithCsrf(email, password, path = '/api/auth/login') {
+  const jar = new CookieJar()
+  await api('/api/auth/session', { jar })
+  const res = await api(path, {
+    method: 'POST',
+    jar,
+    body: { email, password },
+  })
+  return { jar, res }
+}
+
+describe('Unified Backend API & CRUD Compatibility Suite', () => {
+  before(async () => {
+    resetMemoryStore()
+    ensureMemoryCmsSeed()
+    await ensureMemoryDefaultAdmin()
+    await ensureDefaultAdmin()
+    server = app.listen(0, '127.0.0.1')
+    await new Promise((resolve) => server.once('listening', resolve))
+    const addr = server.address()
+    baseUrl = `http://127.0.0.1:${addr.port}`
+  })
+
+  after(async () => {
+    if (server) {
+      await new Promise((resolve) => server.close(resolve))
+    }
+    rmSync(tempDir, { recursive: true, force: true })
+  })
+
+  it('serves health checks on both /api/health and /api/v1/admin/health', async () => {
+    const r1 = await api('/api/health')
+    assert.equal(r1.status, 200)
+    assert.equal(r1.data.ok, true)
+    assert.ok(r1.data.service)
+
+    const r2 = await api('/api/v1/admin/health')
+    assert.equal(r2.status, 200)
+    assert.equal(r2.data.ok, true)
+  })
+
+  it('enforces authentication, CSRF protection, password update, and staff lifecycle', async () => {
+    // 1. Unauthenticated protected route fails with 401
+    const unauthStaff = await api('/api/staff')
+    assert.equal(unauthStaff.status, 401)
+
+    // 2. Unauthenticated session state sets CSRF cookie
+    const jar = new CookieJar()
+    const unauth = await api('/api/auth', { jar })
+    assert.equal(unauth.status, 200)
+    assert.equal(unauth.data.authenticated, false)
+    assert.ok(jar.get('emi_admin_csrf'))
+
+    // 3. Invalid login fails with 401 (with valid CSRF token)
+    const badLogin = await api('/api/auth?action=login', {
+      method: 'POST',
+      jar,
+      body: { email: 'admin@mobileemilocker.com', password: 'WrongPassword!' },
+    })
+    assert.equal(badLogin.status, 401)
+
+    // 4. Default admin login via legacy query route succeeds and issues session + csrf cookies
+    const login = await api('/api/auth?action=login', {
+      method: 'POST',
+      jar,
+      body: { email: 'admin@mobileemilocker.com', password: 'Admin@123456' },
+    })
+    assert.equal(login.status, 200)
+    assert.equal(login.data.ok, true)
+    assert.equal(login.data.user.email, 'admin@mobileemilocker.com')
+    assert.ok(jar.get('emi_admin_session'))
+    assert.ok(jar.get('emi_admin_csrf'))
+
+    // 5. /api/v1/admin/auth recognizes authenticated session
+    const sessionCheck = await api('/api/v1/admin/auth', { jar })
+    assert.equal(sessionCheck.status, 200)
+    assert.equal(sessionCheck.data.authenticated, true)
+
+    // 6. CSRF rejection on mutation without X-CSRF-Token
+    const csrfFail = await fetch(`${baseUrl}/api/collections/blogs`, {
+      method: 'POST',
+      headers: {
+        Cookie: jar.header(),
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ title: 'Should Fail Without CSRF' }),
+    })
+    assert.equal(csrfFail.status, 403)
+
+    // 7. Profile GET & PATCH
+    const profileGet = await api('/api/profile', { jar })
+    assert.equal(profileGet.status, 200)
+    assert.equal(profileGet.data.ok, true)
+
+    const profilePatch = await api('/api/profile', {
+      method: 'PATCH',
+      jar,
+      body: { name: 'Super Admin Updated', mobile: '+919999999999' },
+    })
+    assert.equal(profilePatch.status, 200)
+    assert.equal(profilePatch.data.profile.name, 'Super Admin Updated')
+
+    // 8. Login history & activity
+    const historyRes = await api('/api/v1/admin/login-history?page=1', { jar })
+    assert.equal(historyRes.status, 200)
+    assert.equal(historyRes.data.ok, true)
+    assert.ok(Array.isArray(historyRes.data.history))
+
+    const activityRes = await api('/api/activity', { jar })
+    assert.equal(activityRes.status, 200)
+    assert.equal(activityRes.data.ok, true)
+    assert.ok(Array.isArray(activityRes.data.records))
+
+    // 9. Password GET & POST (/api/v1/admin/password)
+    const pwGet = await api('/api/v1/admin/password', { jar })
+    assert.equal(pwGet.status, 200)
+
+    const pwUpdate = await api('/api/v1/admin/password', {
+      method: 'POST',
+      jar,
+      body: {
+        currentPassword: 'Admin@123456',
+        newPassword: 'NewAdmin@123456',
+        confirmPassword: 'NewAdmin@123456',
+      },
+    })
+    assert.equal(pwUpdate.status, 200)
+    assert.equal(pwUpdate.data.ok, true)
+
+    // 10. Create staff user, log in as staff, deactivate -> login blocked, then delete
+    const staffCreate = await api('/api/staff', {
+      method: 'POST',
+      jar,
+      body: {
+        name: 'Editor One',
+        email: 'editor@mobileemilocker.com',
+        password: 'Editor@123456',
+        role: 'editor',
+      },
+    })
+    assert.equal(staffCreate.status, 201)
+    assert.equal(staffCreate.data.ok, true)
+    const staffId = staffCreate.data.record.id
+
+    const editorAttempt1 = await loginWithCsrf('editor@mobileemilocker.com', 'Editor@123456')
+    assert.equal(editorAttempt1.res.status, 200)
+
+    const deactivate = await api(`/api/staff/${staffId}`, {
+      method: 'PATCH',
+      jar,
+      body: {
+        name: 'Editor One',
+        email: 'editor@mobileemilocker.com',
+        role: 'editor',
+        status: 'inactive',
+      },
+    })
+    assert.equal(deactivate.status, 200)
+    assert.equal(deactivate.data.record.status, 'inactive')
+
+    const blockedEditorLogin = await loginWithCsrf('editor@mobileemilocker.com', 'Editor@123456')
+    assert.equal(blockedEditorLogin.res.status, 401)
+
+    const staffDel = await api(`/api/staff/${staffId}`, {
+      method: 'DELETE',
+      jar,
+    })
+    assert.equal(staffDel.status, 200)
+
+    // 11. Logout clears session
+    const logoutRes = await api('/api/auth/logout', { method: 'POST', jar })
+    assert.equal(logoutRes.status, 200)
+    const afterLogout = await api('/api/auth', { jar })
+    assert.equal(afterLogout.data.authenticated, false)
+
+    // Restore default password for subsequent tests
+    const relogin = await loginWithCsrf('admin@mobileemilocker.com', 'NewAdmin@123456')
+    assert.equal(relogin.res.status, 200)
+    const pwRestore = await api('/api/password', {
+      method: 'POST',
+      jar: relogin.jar,
+      body: {
+        currentPassword: 'NewAdmin@123456',
+        newPassword: 'Admin@123456',
+        confirmPassword: 'Admin@123456',
+      },
+    })
+    assert.equal(pwRestore.status, 200)
+  })
+
+  it('performs full CMS CRUD (blogs, FAQs, case studies, pages) and reflects changes in Website bootstrap', async () => {
+    const { jar, res: loginRes } = await loginWithCsrf(
+      'admin@mobileemilocker.com',
+      'Admin@123456',
+    )
+    assert.equal(loginRes.status, 200)
+
+    // 1. Create Blog from Admin
+    const createdBlog = await api('/api/collections/blogs', {
+      method: 'POST',
+      jar,
+      body: {
+        title: 'Unified Backend Launch Guide',
+        slug: 'unified-backend-launch-guide',
+        excerpt: 'Single Express API powering admin and website.',
+        content: 'Full article body for unified backend.',
+        status: 'published',
+        category: 'Engineering',
+      },
+    })
+    assert.equal(createdBlog.status, 201)
+    assert.equal(createdBlog.data.ok, true)
+    const blogId = createdBlog.data.record.id
+
+    // Verify Blog appears in Website bootstrap
+    const bootAfterCreate = await api('/api/site/bootstrap')
+    assert.equal(bootAfterCreate.status, 200)
+    assert.equal(bootAfterCreate.data.ok, true)
+    const foundBlog = bootAfterCreate.data.collections.blogs.find((b) => b.id === blogId)
+    assert.ok(foundBlog, 'Newly created blog should appear in website bootstrap')
+    assert.equal(foundBlog.title, 'Unified Backend Launch Guide')
+
+    // Track Blog click from Website
+    const clickRes = await api('/api/site/blogs/unified-backend-launch-guide/click', {
+      method: 'POST',
+    })
+    assert.equal(clickRes.status, 200)
+    assert.equal(clickRes.data.ok, true)
+
+    // Update Blog from Admin
+    const updatedBlog = await api(`/api/collections/blogs/${blogId}`, {
+      method: 'PUT',
+      jar,
+      body: {
+        title: 'Unified Backend Launch Guide v2',
+        slug: 'unified-backend-launch-guide',
+        status: 'published',
+      },
+    })
+    assert.equal(updatedBlog.status, 200)
+    assert.equal(updatedBlog.data.record.title, 'Unified Backend Launch Guide v2')
+
+    // Optimistic concurrency 409 check on bulk reorder
+    const blogsList = await api('/api/collections/blogs', { jar })
+    assert.equal(blogsList.status, 200)
+    const staleRes = await api('/api/collections/blogs', {
+      method: 'POST',
+      jar,
+      body: { revision: 'stale-revision-hash', records: blogsList.data.records },
+    })
+    assert.equal(staleRes.status, 409)
+
+    const validReorder = await api('/api/collections/blogs', {
+      method: 'POST',
+      jar,
+      body: { revision: blogsList.data.revision, records: blogsList.data.records },
+    })
+    assert.equal(validReorder.status, 200)
+
+    // Delete Blog and verify removed from website bootstrap
+    const delBlog = await api(`/api/collections/blogs/${blogId}`, {
+      method: 'DELETE',
+      jar,
+    })
+    assert.equal(delBlog.status, 200)
+
+    const bootAfterDelete = await api('/api/site/bootstrap')
+    assert.equal(
+      bootAfterDelete.data.collections.blogs.some((b) => b.id === blogId),
+      false,
+    )
+
+    // 2. Create & Delete FAQ + Case Study
+    const faqRes = await api('/api/collections/faqs', {
+      method: 'POST',
+      jar,
+      body: {
+        question: 'Does unified backend preserve schemas?',
+        answer: 'Yes, Admin and Website schemas stay separated.',
+        status: 'published',
+      },
+    })
+    assert.equal(faqRes.status, 201)
+    const csRes = await api('/api/collections/casestudies', {
+      method: 'POST',
+      jar,
+      body: {
+        title: 'Retail Chain EMI Scale',
+        slug: 'retail-chain-emi-scale',
+        status: 'published',
+      },
+    })
+    assert.equal(csRes.status, 201)
+
+    const siteAfterFaq = await api('/api/site/bootstrap')
+    assert.ok(siteAfterFaq.data.collections.faqs.some((f) => f.id === faqRes.data.record.id))
+    assert.ok(siteAfterFaq.data.collections.casestudies.some((c) => c.id === csRes.data.record.id))
+
+    await api(`/api/collections/faqs/${faqRes.data.record.id}`, { method: 'DELETE', jar })
+    await api(`/api/collections/casestudies/${csRes.data.record.id}`, {
+      method: 'DELETE',
+      jar,
+    })
+
+    // 3. Public SEO & Dashboard + Website traffic
+    const publicSeo = await api('/api/public/seo')
+    assert.equal(publicSeo.status, 200)
+
+    const dashboardRes = await api('/api/dashboard?days=30', { jar })
+    assert.equal(dashboardRes.status, 200)
+    assert.equal(dashboardRes.data.ok, true)
+
+    const trafficRes = await api('/api/site/traffic', {
+      method: 'POST',
+      body: { path: '/blogs' },
+    })
+    assert.equal(trafficRes.status, 200)
+  })
+
+  it('handles website inquiries, media upload/serve/delete, and super-distributor lifecycle', async () => {
+    const { jar, res: loginRes } = await loginWithCsrf(
+      'admin@mobileemilocker.com',
+      'Admin@123456',
+    )
+    assert.equal(loginRes.status, 200)
+
+    // 1. Inquiry validation and submission
+    const invalidInquiry = await api('/api/inquiries', {
+      method: 'POST',
+      body: { name: '' },
+    })
+    assert.equal(invalidInquiry.status, 400)
+
+    const validInquiry = await api('/api/inquiries', {
+      method: 'POST',
+      body: {
+        name: 'Test Lead',
+        email: 'lead@example.com',
+        phone: '+919876543210',
+        requirement: 'White Label Partner',
+        message: 'Interested in EMI Locker.',
+        page: '/contact',
+      },
+    })
+    assert.equal(validInquiry.status, 201)
+    assert.equal(validInquiry.data.ok, true)
+
+    const inquiriesList = await api('/api/collections/inquiries', { jar })
+    assert.equal(inquiriesList.status, 200)
+    assert.ok(inquiriesList.data.records.some((r) => r.email === 'lead@example.com'))
+
+    const alertsRes = await api('/api/alerts', { jar })
+    assert.equal(alertsRes.status, 200)
+    assert.equal(alertsRes.data.ok, true)
+
+    // 2. Media upload, static file fetch, and deletion
+    const mediaUpload = await api('/api/media', {
+      method: 'POST',
+      jar,
+      body: {
+        name: 'pixel.png',
+        alt: 'Test Pixel',
+        data: TINY_PNG_DATA_URL,
+      },
+    })
+    assert.equal(mediaUpload.status, 201)
+    const uploadedRecord = mediaUpload.data.record
+    assert.ok(uploadedRecord.url.startsWith('/uploads/'))
+
+    const staticFetch = await fetch(`${baseUrl}${uploadedRecord.url}`)
+    assert.equal(staticFetch.status, 200)
+
+    const mediaDelete = await api(`/api/media/${uploadedRecord.id}`, {
+      method: 'DELETE',
+      jar,
+    })
+    assert.equal(mediaDelete.status, 200)
+
+    // 3. Super Distributor create, approve KYC, soft-delete, restore
+    const sdCreate = await api('/api/super-distributors', {
+      method: 'POST',
+      jar,
+      body: {
+        fullName: 'Acme Distributors',
+        email: 'acme@distributors.test',
+        phone: '9876543210',
+        city: 'Delhi',
+        state: 'Delhi',
+      },
+    })
+    assert.equal(sdCreate.status, 201)
+    assert.equal(sdCreate.data.ok, true)
+    const sdId = sdCreate.data.record.id
+
+    const sdApprove = await api(`/api/super-distributors/${sdId}`, {
+      method: 'POST',
+      jar,
+      body: { action: 'approve' },
+    })
+    assert.equal(sdApprove.status, 200)
+    assert.equal(sdApprove.data.record.kycStatus, 'verified')
+
+    const sdDelete = await api(`/api/super-distributors/${sdId}`, {
+      method: 'POST',
+      jar,
+      body: { action: 'delete' },
+    })
+    assert.equal(sdDelete.status, 200)
+    assert.equal(sdDelete.data.record.status, 'deleted')
+
+    const sdRestore = await api(`/api/super-distributors/${sdId}`, {
+      method: 'POST',
+      jar,
+      body: { action: 'restore' },
+    })
+    assert.equal(sdRestore.status, 200)
+    assert.equal(sdRestore.data.record.status, 'active')
+  })
+})

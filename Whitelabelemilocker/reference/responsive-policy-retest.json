@@ -1,0 +1,70 @@
+{
+  "widths": [
+    320,
+    390,
+    640,
+    768,
+    1024,
+    1440
+  ],
+  "pageCount": 1,
+  "checks": 6,
+  "errors": [],
+  "issues": [],
+  "results": [
+    {
+      "path": "/acceptable-use-policy",
+      "width": 320,
+      "pageWidth": 320,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 390,
+      "pageWidth": 390,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 640,
+      "pageWidth": 640,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 768,
+      "pageWidth": 768,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 1024,
+      "pageWidth": 1024,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 0,
+      "mobileToggle": true
+    },
+    {
+      "path": "/acceptable-use-policy",
+      "width": 1440,
+      "pageWidth": 1440,
+      "overflowing": [],
+      "headings": [],
+      "navVisible": 5,
+      "mobileToggle": false
+    }
+  ]
+}
