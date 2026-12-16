@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build -- --outDir dist/admin",
+  "outputDirectory": "dist",
+  "routes": [
+    { "src": "^/(admin)?$", "headers": { "Location": "/admin/" }, "status": 307 },
+    { "src": "^/((?:api|uploads)(?:/.*)?)$", "dest": "${BACKEND_ORIGIN}/$1", "env": ["BACKEND_ORIGIN"] },
+    { "handle": "filesystem" },
+    { "src": "^/admin/.*$", "dest": "/admin/index.html" }
+  ]
+}

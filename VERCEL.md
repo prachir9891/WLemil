@@ -1,6 +1,6 @@
 # Deploy the frontends to Vercel
 
-Create two Vercel projects from the same GitLab repository. Each project builds its own Vite app and sends `/api` and `/uploads` requests to the shared Express backend.
+Create two Vercel projects from [prachir9891/WLemil on GitHub](https://github.com/prachir9891/WLemil). Each project builds its own Vite app and sends `/api` and `/uploads` requests to the shared Express backend.
 
 ## Prepare the backend
 
@@ -10,7 +10,7 @@ Create two Vercel projects from the same GitLab repository. Each project builds 
 
 ## Import the two projects
 
-1. Commit these deployment files and push them to `prkashi1` on GitLab. In Vercel, select **Add New → Project**, connect GitLab, and import `harsh_websites/my-first-project`. Repeat the import for the second frontend.
+1. In Vercel, select **Add New → Project**, connect GitHub, and import `prachir9891/WLemil` from `main`. Repeat the import for the second frontend.
 2. Use these settings for the two projects.
 
    | Project name | Root Directory | Framework | Install Command | Build Command | Output Directory |
@@ -18,10 +18,9 @@ Create two Vercel projects from the same GitLab repository. Each project builds 
    | `mobile-emi-locker` | `Mobile EMI Locker` | Vite | `npm ci` | `npm run build -- --outDir dist/admin` | `dist` |
    | `white-label-emi-locker` | `Whitelabelemilocker` | Vite | `npm ci` | `npm run build` | `dist` |
 
-   Each `vercel.js` supplies the install, build, and output settings. Select Node.js **22.x** for the website. The admin app's `engines.node` range takes precedence over the dashboard setting, so Vercel selects a supported version that satisfies `>=22.13.0`. The project roots can build with access to files outside their directories disabled. [Vercel Node.js version settings](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions)
-3. In each project's **Environment Variables**, add `BACKEND_ORIGIN` with the value `https://YOUR-BACKEND-HOST`. Use the HTTPS origin by itself, without `/api`. Set it for **Production** and for **Preview** if you plan to deploy previews. Database credentials and backend secrets belong on the backend host.
-4. If `prkashi1` should serve production, open each project's **Settings → Environments → Production → Branch Tracking** and select `prkashi1`. Deploy that branch. If it is only for review, keep your production branch setting and use the Preview deployment from `prkashi1`.
-5. Once the frontend domains are available, add them to `CORS_ORIGIN` as described above. Deploy again after changing a Vercel environment variable.
+   Each `vercel.json` supplies the install, build, and output settings. Both apps select Node.js **22.x** via `engines.node` and can build from their project roots. [Vercel Node.js version settings](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions)
+3. In each project's **Environment Variables**, add `BACKEND_ORIGIN` with the value `https://YOUR-BACKEND-HOST`. Use the HTTPS origin by itself, without a trailing slash or `/api`. Set it for **Production** and for **Preview** if you plan to deploy previews. Database credentials and backend secrets belong on the backend host. [Environment variables in Vercel routes](https://vercel.com/docs/project-configuration/vercel-json#using-environment-variables-in-routes)
+4. Use `main` as the production branch. Once the frontend domains are available, add them to the backend's `CORS_ORIGIN`. Redeploy after changing a Vercel environment variable.
 
 ## Check the deployments
 
@@ -29,4 +28,4 @@ Create two Vercel projects from the same GitLab repository. Each project builds 
 - On the website domain, open and refresh `/contact-us`. Confirm `/api/site/bootstrap` returns JSON and submit a test inquiry. Confirm it appears in the admin portal.
 - On both domains, open `/api/health` and an existing `/uploads/...` URL to verify Vercel forwards the requests.
 
-See the Vercel guides for [GitLab imports](https://vercel.com/docs/git/vercel-for-gitlab), [monorepo roots](https://vercel.com/docs/monorepos), [production branch tracking](https://vercel.com/docs/git#customizing-the-production-branch), and [environment variables](https://vercel.com/docs/environment-variables).
+See the Vercel guides for [GitHub imports](https://vercel.com/docs/git/vercel-for-github), [monorepo roots](https://vercel.com/docs/monorepos), and [production branch tracking](https://vercel.com/docs/git#customizing-the-production-branch).
