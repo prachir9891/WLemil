@@ -5,7 +5,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "routes": [
-    { "src": "^/((?:api|uploads)(?:/.*)?)$", "dest": "${BACKEND_ORIGIN}/$1", "env": ["BACKEND_ORIGIN"] },
+    { "src": "^/((?:api|uploads)(?:/.*)?)$", "dest": "https://wlemil.onrender.com/$1" },
     { "handle": "filesystem" },
     { "src": "/(.*)", "dest": "/index.html" }
   ]

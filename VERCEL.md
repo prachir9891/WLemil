@@ -19,8 +19,8 @@ Create two Vercel projects from [prachir9891/WLemil on GitHub](https://github.co
    | `white-label-emi-locker` | `Whitelabelemilocker` | Vite | `npm ci` | `npm run build` | `dist` |
 
    Each `vercel.json` supplies the install, build, and output settings. Both apps select Node.js **22.x** via `engines.node` and can build from their project roots. [Vercel Node.js version settings](https://vercel.com/docs/functions/runtimes/node-js/node-js-versions)
-3. In each project's **Environment Variables**, add `BACKEND_ORIGIN` with the value `https://YOUR-BACKEND-HOST`. Use the HTTPS origin by itself, without a trailing slash or `/api`. Set it for **Production** and for **Preview** if you plan to deploy previews. Database credentials and backend secrets belong on the backend host. [Environment variables in Vercel routes](https://vercel.com/docs/project-configuration/vercel-json#using-environment-variables-in-routes)
-4. Use `main` as the production branch. Once the frontend domains are available, add them to the backend's `CORS_ORIGIN`. Redeploy after changing a Vercel environment variable.
+3. Both `vercel.json` files route `/api` and `/uploads` to `https://wlemil.onrender.com`. Update both route destinations if the backend domain changes. Database credentials and backend secrets belong on Render.
+4. Use `main` as the production branch. Once the frontend domains are available, add them to the backend's `CORS_ORIGIN` on Render.
 
 ## Check the deployments
 

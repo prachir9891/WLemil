@@ -6,7 +6,7 @@
   "outputDirectory": "dist",
   "routes": [
     { "src": "^/(admin)?$", "headers": { "Location": "/admin/" }, "status": 307 },
-    { "src": "^/((?:api|uploads)(?:/.*)?)$", "dest": "${BACKEND_ORIGIN}/$1", "env": ["BACKEND_ORIGIN"] },
+    { "src": "^/((?:api|uploads)(?:/.*)?)$", "dest": "https://wlemil.onrender.com/$1" },
     { "handle": "filesystem" },
     { "src": "^/admin/.*$", "dest": "/admin/index.html" }
   ]
