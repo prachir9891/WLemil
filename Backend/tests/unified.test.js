@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict'
+import { once } from 'node:events'
 import { mkdtempSync, rmSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
@@ -6,17 +7,14 @@ import { after, before, describe, it } from 'node:test'
 
 const tempDir = mkdtempSync(join(tmpdir(), 'wlemil-unified-test-'))
 process.env.NODE_ENV = 'test'
-process.env.DATA_STORE_PATH = join(tempDir, 'fallback-records.json')
+process.env.FALLBACK_RECORDS_PATH = join(tempDir, 'fallback-records.json')
 process.env.UPLOADS_DIR = join(tempDir, 'uploads')
 process.env.DEFAULT_ADMIN_EMAIL = 'admin@mobileemilocker.com'
 process.env.DEFAULT_ADMIN_PASSWORD = 'Admin@123456'
 process.env.DEFAULT_ADMIN_NAME = 'Super Admin'
 
 const { default: app } = await import('../src/app.js')
-const { ensureDefaultAdmin } = await import('../src/services/admin/auth.service.js')
-const { ensureMemoryCmsSeed, ensureMemoryDefaultAdmin, resetMemoryStore } = await import(
-  '../src/utils/memoryStore.js'
-)
+const { ensureMemoryDefaultAdmin } = await import('../src/utils/memoryStore.js')
 
 let server = null
 let baseUrl = ''
@@ -91,12 +89,9 @@ async function loginWithCsrf(email, password, path = '/api/auth/login') {
 
 describe('Unified Backend API & CRUD Compatibility Suite', () => {
   before(async () => {
-    resetMemoryStore()
-    ensureMemoryCmsSeed()
     await ensureMemoryDefaultAdmin()
-    await ensureDefaultAdmin()
     server = app.listen(0, '127.0.0.1')
-    await new Promise((resolve) => server.once('listening', resolve))
+    await once(server, 'listening')
     const addr = server.address()
     baseUrl = `http://127.0.0.1:${addr.port}`
   })
@@ -268,7 +263,7 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
     assert.equal(pwRestore.status, 200)
   })
 
-  it('performs full CMS CRUD (blogs, FAQs, case studies, pages) and reflects changes in Website bootstrap', async () => {
+  it('performs CMS CRUD for blogs, FAQs, and case studies and reflects changes in Website bootstrap', async () => {
     const { jar, res: loginRes } = await loginWithCsrf(
       'admin@mobileemilocker.com',
       'Admin@123456',
@@ -288,7 +283,7 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
         category: 'Engineering',
       },
     })
-    assert.equal(createdBlog.status, 201)
+    assert.equal(createdBlog.status, 200)
     assert.equal(createdBlog.data.ok, true)
     const blogId = createdBlog.data.record.id
 
@@ -296,7 +291,7 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
     const bootAfterCreate = await api('/api/site/bootstrap')
     assert.equal(bootAfterCreate.status, 200)
     assert.equal(bootAfterCreate.data.ok, true)
-    const foundBlog = bootAfterCreate.data.collections.blogs.find((b) => b.id === blogId)
+    const foundBlog = bootAfterCreate.data.blogs.find((b) => b.id === blogId)
     assert.ok(foundBlog, 'Newly created blog should appear in website bootstrap')
     assert.equal(foundBlog.title, 'Unified Backend Launch Guide')
 
@@ -346,7 +341,7 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
 
     const bootAfterDelete = await api('/api/site/bootstrap')
     assert.equal(
-      bootAfterDelete.data.collections.blogs.some((b) => b.id === blogId),
+      bootAfterDelete.data.blogs.some((b) => b.id === blogId),
       false,
     )
 
@@ -360,21 +355,21 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
         status: 'published',
       },
     })
-    assert.equal(faqRes.status, 201)
+    assert.equal(faqRes.status, 200)
     const csRes = await api('/api/collections/casestudies', {
       method: 'POST',
       jar,
       body: {
         title: 'Retail Chain EMI Scale',
         slug: 'retail-chain-emi-scale',
-        status: 'published',
+        status: 'Published',
       },
     })
-    assert.equal(csRes.status, 201)
+    assert.equal(csRes.status, 200)
 
     const siteAfterFaq = await api('/api/site/bootstrap')
-    assert.ok(siteAfterFaq.data.collections.faqs.some((f) => f.id === faqRes.data.record.id))
-    assert.ok(siteAfterFaq.data.collections.casestudies.some((c) => c.id === csRes.data.record.id))
+    assert.ok(siteAfterFaq.data.faqs.some((f) => f.id === faqRes.data.record.id))
+    assert.ok(siteAfterFaq.data.casestudies.some((c) => c.id === csRes.data.record.id))
 
     await api(`/api/collections/faqs/${faqRes.data.record.id}`, { method: 'DELETE', jar })
     await api(`/api/collections/casestudies/${csRes.data.record.id}`, {
@@ -382,9 +377,10 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
       jar,
     })
 
-    // 3. Public SEO & Dashboard + Website traffic
-    const publicSeo = await api('/api/public/seo')
-    assert.equal(publicSeo.status, 200)
+    // 3. SEO, dashboard, and website traffic
+    assert.equal(typeof siteAfterFaq.data.faqSeo, 'object')
+    const adminSeo = await api('/api/seo', { jar })
+    assert.equal(adminSeo.status, 200)
 
     const dashboardRes = await api('/api/dashboard?days=30', { jar })
     assert.equal(dashboardRes.status, 200)

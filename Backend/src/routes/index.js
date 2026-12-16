@@ -1,4 +1,5 @@
 import express, { Router } from 'express'
+import { requireDb } from '../middleware/auth.middleware.js'
 import { notFoundHandler } from '../middleware/notFound.middleware.js'
 import healthRoutes from './health.routes.js'
 import accountRoutes from './admin/account.routes.js'
@@ -18,12 +19,13 @@ const websiteMiddleware = [
 const router = Router()
 
 router.use(healthRoutes)
-router.use('/inquiries', ...websiteMiddleware, inquiryRoutes, notFoundHandler)
-router.use('/site', ...websiteMiddleware, siteRoutes, notFoundHandler)
+router.use('/inquiries', requireDb, ...websiteMiddleware, inquiryRoutes, notFoundHandler)
+router.use('/site', requireDb, ...websiteMiddleware, siteRoutes, notFoundHandler)
 
 export const adminRoutes = Router()
 
 adminRoutes.use(healthRoutes)
+adminRoutes.use(requireDb)
 adminRoutes.use('/public', publicRoutes)
 adminRoutes.use(authRoutes)
 adminRoutes.use(accountRoutes)

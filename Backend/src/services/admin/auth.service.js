@@ -173,10 +173,9 @@ export async function registerUser(body) {
   if (existing) throw new ApiError(409, 'An account with this email already exists.')
 
   const hasUsers = Boolean(await User.exists({}))
-  if (!hasUsers && env.nodeEnv === 'production' && env.setupToken) {
-    if (!safeEqual(String(body.setupToken || ''), env.setupToken)) {
-      throw new ApiError(403, 'A valid installation setup token is required.')
-    }
+  if (!hasUsers && env.nodeEnv === 'production' &&
+      (!env.setupToken || !safeEqual(String(body.setupToken || ''), env.setupToken))) {
+    throw new ApiError(403, 'A valid installation setup token is required.')
   }
 
   const isFirst = !hasUsers

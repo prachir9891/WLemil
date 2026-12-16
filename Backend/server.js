@@ -9,8 +9,11 @@ import { ensureMongoCmsSeed } from './src/services/admin/collection.service.js'
 import { ensureMemoryDefaultAdmin } from './src/utils/memoryStore.js'
 
 async function start() {
-  if (env.useMemoryStore && env.nodeEnv === 'production') {
-    throw new Error('AUTH_STORE=memory is available during development only.')
+  const production = env.nodeEnv === 'production'
+  if (production) {
+    if (env.useMemoryStore) throw new Error('AUTH_STORE=memory is available during development only.')
+    if (!process.env.MONGODB_URI?.trim()) throw new Error('Set MONGODB_URI for production.')
+    if (!process.env.JWT_SECRET?.trim()) throw new Error('Set JWT_SECRET for production.')
   }
 
   let ready = false
@@ -36,6 +39,7 @@ async function start() {
         await ensureDefaultAdmin()
         await ensureMongoCmsSeed()
       } catch (err) {
+        if (production) throw err
         console.warn(`[Backend] MongoDB initialization failed: ${err.message}`)
         await ensureMemoryDefaultAdmin()
       }
