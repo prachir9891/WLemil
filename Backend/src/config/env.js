@@ -6,10 +6,15 @@ const backendDir = fileURLToPath(new URL('../../', import.meta.url))
 
 dotenv.config({ path: resolve(backendDir, '.env') })
 
+const onRender = process.env.RENDER === 'true'
+const port = onRender
+  ? process.env.PORT || 10000
+  : process.env.BACKEND_PORT || process.env.PORT || 3019
+
 export const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
-  port: Number(process.env.BACKEND_PORT || process.env.PORT || 3019),
-  host: process.env.HOST || '127.0.0.1',
+  port: Number(port),
+  host: onRender ? '0.0.0.0' : process.env.HOST || '127.0.0.1',
   mongoUri: process.env.MONGODB_URI || 'mongodb://127.0.0.1:27017/wlemiladmin',
   websiteDbName: process.env.WEBSITE_DB_NAME || 'wlemilwebsite',
   useMemoryStore: process.env.AUTH_STORE === 'memory',
