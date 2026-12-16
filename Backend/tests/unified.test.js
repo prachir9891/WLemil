@@ -7,6 +7,9 @@ import { after, before, describe, it } from 'node:test'
 
 const tempDir = mkdtempSync(join(tmpdir(), 'wlemil-unified-test-'))
 process.env.NODE_ENV = 'test'
+process.env.RENDER = 'true'
+process.env.RENDER_EXTERNAL_HOSTNAME = 'wlemil.onrender.com'
+process.env.CORS_ORIGIN = 'https://website.example.com'
 process.env.FALLBACK_RECORDS_PATH = join(tempDir, 'fallback-records.json')
 process.env.UPLOADS_DIR = join(tempDir, 'uploads')
 process.env.DEFAULT_ADMIN_EMAIL = 'admin@mobileemilocker.com'
@@ -112,6 +115,24 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
     const r2 = await api('/api/v1/admin/health')
     assert.equal(r2.status, 200)
     assert.equal(r2.data.ok, true)
+  })
+
+  it('allows the deployed admin origin and configured website origin', async () => {
+    const preflight = (origin) => api('/api/v1/admin/auth/login', {
+      method: 'OPTIONS',
+      headers: { Origin: origin, 'Access-Control-Request-Method': 'POST' },
+    })
+
+    for (const origin of ['https://mobilemilock.vercel.app', 'https://website.example.com']) {
+      const response = await preflight(origin)
+      assert.equal(response.status, 204)
+      assert.equal(response.headers.get('access-control-allow-origin'), origin)
+      assert.equal(response.headers.get('access-control-allow-credentials'), 'true')
+    }
+
+    const denied = await preflight('https://unrelated.vercel.app')
+    assert.equal(denied.status, 403)
+    assert.equal(denied.headers.get('access-control-allow-origin'), null)
   })
 
   it('enforces authentication, CSRF protection, password update, and staff lifecycle', async () => {

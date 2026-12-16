@@ -10,6 +10,11 @@ const onRender = process.env.RENDER === 'true'
 const port = onRender
   ? process.env.PORT || 10000
   : process.env.BACKEND_PORT || process.env.PORT || 3019
+const configuredOrigins = process.env.CORS_ORIGIN ||
+  'http://127.0.0.1:5173,http://localhost:5173,http://127.0.0.1:5188,http://localhost:5188'
+const renderAdminOrigin = onRender && process.env.RENDER_EXTERNAL_HOSTNAME === 'wlemil.onrender.com'
+  ? 'https://mobilemilock.vercel.app'
+  : ''
 
 export const env = {
   nodeEnv: process.env.NODE_ENV || 'development',
@@ -21,8 +26,7 @@ export const env = {
   fallbackRecordsPath: resolve(backendDir, process.env.FALLBACK_RECORDS_PATH || 'data/fallback-records.json'),
   uploadsDir: resolve(backendDir, process.env.UPLOADS_DIR || 'uploads'),
   redisUrl: process.env.REDIS_URL || '',
-  corsOrigin: process.env.CORS_ORIGIN ||
-    'http://127.0.0.1:5173,http://localhost:5173,http://127.0.0.1:5188,http://localhost:5188',
+  corsOrigin: [configuredOrigins, renderAdminOrigin].filter(Boolean).join(','),
   jwtSecret: process.env.JWT_SECRET || 'change-this-admin-secret-in-production',
   setupToken: process.env.EMI_SETUP_TOKEN || '',
   defaultAdminName: process.env.DEFAULT_ADMIN_NAME || 'Super Admin',
