@@ -19,7 +19,7 @@ export default function SiteHeader() {
   const companyPinned = useRef(false);
   const { pathname } = useLocation();
 
-  const topLinks = headerMenu?.filter((item) => !item.parent) || null;
+  const topLinks = headerMenu?.filter((item) => !item.parent || !["Company", "Our Policy"].includes(item.parent)) || null;
   const companyLinks = headerMenu?.filter((item) => item.parent === "Company") || null;
   const policyLinks = headerMenu?.filter((item) => item.parent === "Our Policy") || null;
   const phoneHref = settings.phone ? `tel:${settings.phone.replace(/\s+/g, "")}` : "tel:+918882653043";
@@ -164,20 +164,7 @@ export default function SiteHeader() {
           <div className="menu-header">
             <div className="dsk-logo">
               <a className="nav-brand" href="/">
-                <img
-                  src="/assets/Mobile-EMI-Locker.svg"
-                  alt="White Label EMI Locker"
-                  className="mega-white-logo"
-                  width="240"
-                  height="54"
-                />
-                <img
-                  src="/assets/Mobile-EMI-Locker.svg"
-                  alt="White Label EMI Locker"
-                  className="mega-darks-logo"
-                  width="240"
-                  height="54"
-                />
+                <img className="devolyt-logo" src="/assets/devolyt-logo.jpeg" alt="Devolyt Technologies" width="240" height="57" />
               </a>
             </div>
             <div

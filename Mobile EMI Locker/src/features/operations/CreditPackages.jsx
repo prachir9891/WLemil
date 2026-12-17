@@ -1,3 +1,4 @@
+import { AdminRecordList } from '../admin/AdminRecords.jsx'
 import * as React from 'react'
 import { Link } from 'react-router-dom'
 import { n1 } from './fixtures.js'
@@ -12,6 +13,7 @@ import {
 } from '../../shared/components.jsx'
 
 function CreditPackages() {
+  const [revision, setRevision] = React.useState(0)
   const [r, d] = React.useState(null)
   const { notify } = useWorkspace()
   return (
@@ -83,6 +85,7 @@ function CreditPackages() {
                   status: 'pending',
                 })
                 notify('Purchase request saved.')
+                setRevision(value => value + 1)
                 d(null)
               } catch (error) {
                 notify(error.message)
@@ -93,6 +96,7 @@ function CreditPackages() {
           </Button>
         </Modal>
       )}
+      <AdminRecordList key={revision} moduleKey="retailer-orders" />
     </>
   )
 }

@@ -3,6 +3,7 @@ import { requestJson } from '../../shared/api.js'
 
 export function useCustomerDirectory() {
   const [state, setState] = useState({ drafts: [], loading: true, error: '' })
+  const [revision, setRevision] = useState(0)
 
   useEffect(() => {
     const controller = new AbortController()
@@ -29,10 +30,11 @@ export function useCustomerDirectory() {
           setState({ drafts: [], loading: false, error: error.message })
       })
     return () => controller.abort()
-  }, [])
+  }, [revision])
 
   return {
     ...state,
+    refresh: () => setRevision((value) => value + 1),
     find: id => state.drafts.find(draft => draft.id === id),
   }
 }

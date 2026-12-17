@@ -1,4 +1,5 @@
 import {
+  changeEmail,
   deleteMedia,
   listAlerts,
   listEmailQueue,
@@ -7,6 +8,7 @@ import {
   markAlertsRead,
   retryEmail,
   updateSeoEntry,
+  updateMedia,
   uploadMedia,
 } from '../../services/admin/operations.service.js'
 import { asyncHandler } from '../../utils/asyncHandler.js'
@@ -16,7 +18,8 @@ export const getMediaAction = asyncHandler(async (_req, res) => {
 })
 
 export const postMediaAction = asyncHandler(async (req, res) => {
-  res.status(201).json(await uploadMedia(req.body || {}))
+  const id = req.params.id || req.query.id
+  res.status(id ? 200 : 201).json(id ? await updateMedia(id, req.body || {}, req.user) : await uploadMedia(req.body || {}))
 })
 
 export const deleteMediaAction = asyncHandler(async (req, res) => {
@@ -37,6 +40,18 @@ export const getEmailAction = asyncHandler(async (_req, res) => {
 
 export const postEmailAction = asyncHandler(async (req, res) => {
   res.status(200).json(await retryEmail(req.params.id || req.query.id))
+})
+
+export const updateEmailAction = asyncHandler(async (req, res) => {
+  res.status(200).json(await changeEmail(req.params.id || req.query.id, req.body || {}))
+})
+
+export const deleteEmailAction = asyncHandler(async (req, res) => {
+  res.status(200).json(await changeEmail(req.params.id || req.query.id, {}, true))
+})
+
+export const deleteSeoAction = asyncHandler(async (req, res) => {
+  res.status(200).json(await updateSeoEntry(req.params.id || req.query.id, {}))
 })
 
 export const getAlertsAction = asyncHandler(async (req, res) => {

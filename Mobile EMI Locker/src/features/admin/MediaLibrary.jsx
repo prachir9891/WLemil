@@ -21,5 +21,5 @@ export function MediaLibrary() {
       setRevision(value => value + 1)
     } catch (error) { setMessage(error.message) } finally { setPending(false) }
   }
-  return <><form className="cat-card" onSubmit={upload}><h2>Upload image</h2><label className="field">PNG, JPEG or WebP, up to 5 MB<input name="file" type="file" accept="image/png,image/jpeg,image/webp" required /></label><label className="field">Alternative text<input name="alt" /></label><button className="btn" disabled={pending}>{pending ? 'Uploading…' : 'Upload'}</button>{message && <p role="status">{message}</p>}</form><AdminRecordList key={revision} moduleKey="media" /></>
+  return <><AdminRecordList key={revision} moduleKey="media" /><form className="cat-card" onSubmit={upload}><h2>Upload image</h2><label className="field">PNG, JPEG or WebP, up to 5 MB<input name="file" type="file" accept="image/png,image/jpeg,image/webp" required /></label><label className="field">Alternative text<input name="alt" /></label><button className="btn" disabled={pending}>{pending ? 'Uploading…' : 'Upload'}</button>{message && <p role="status">{message}</p>}</form></>
 }

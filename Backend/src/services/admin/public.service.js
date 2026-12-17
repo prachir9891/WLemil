@@ -71,9 +71,11 @@ export async function getPublicSiteBootstrap(readCollection = readStore, source)
   }
 
   const pages = allPages.filter((item) => !item.status || item.status === 'Published')
-  const hiddenPageSlugs = allPages
-    .filter((item) => item.status && item.status !== 'Published')
-    .map((item) => item.slug)
+  const publishedPageSlugs = new Set(pages.map((item) => item.slug))
+  const hiddenPageSlugs = [...new Set(allPages.flatMap((item) => [
+    ...(item.status && item.status !== 'Published' ? [item.slug] : []),
+    ...(item.originalSlug && item.originalSlug !== item.slug ? [item.originalSlug] : []),
+  ]).filter((slug) => slug && !publishedPageSlugs.has(slug)))]
 
   const blogs = allBlogs.filter((item) => isPublishedBlog(item, today))
   const hiddenBlogSlugs = allBlogs
@@ -107,7 +109,7 @@ export async function getPublicSiteBootstrap(readCollection = readStore, source)
     services: allServices.filter((item) => !item.status || item.status === 'Published'),
     settings,
     notifications: allNotifications.filter((item) => item.status === 'Published'),
-    layouts,
+    layouts: layouts.filter((item) => item.status !== 'Deleted'),
   }
 }
 

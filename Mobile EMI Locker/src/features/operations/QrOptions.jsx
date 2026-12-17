@@ -1,3 +1,4 @@
+import { AdminRecordList } from '../admin/AdminRecords.jsx'
 import { Link } from 'react-router-dom'
 import { enrollmentTypes, kR } from './fixtures.js'
 import { Icon, PageHeading } from '../../shared/components.jsx'
@@ -55,6 +56,7 @@ function QrOptions() {
         </div>
         <Icon name={'ArrowRight'} size={28} />
       </Link>
+      <AdminRecordList moduleKey="retailer-imei" />
     </>
   )
 }

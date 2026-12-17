@@ -108,7 +108,7 @@ export const adminModules = {
   },
 }
 
-adminModules.layouts = { title: 'Shared Layouts', name: 'layout', existingOnly: true, removable: false, fields: [text('name', 'Layout name'), body('description', 'Layout HTML')] }
+adminModules.layouts = { title: 'Shared Layouts', name: 'layout', existingOnly: true, fields: [text('name', 'Layout name'), body('description', 'Layout HTML')] }
 adminModules.email = { title: 'Email Delivery', name: 'email', endpoint: '/api/email', readOnly: true, fields: [text('recipient', 'Recipient'), text('subject', 'Subject'), text('state', 'Status'), text('attempts', 'Attempts'), text('last_error', 'Last error'), text('created_at', 'Created')] }
 
 for (const key of ['products', 'services']) adminModules[key] = {
@@ -118,7 +118,11 @@ for (const key of ['products', 'services']) adminModules[key] = {
 adminModules.settings = { title: 'Website Settings', name: 'setting', fields: [list('name', 'Setting', ['siteName', 'phone', 'email', 'whatsapp', 'address', 'siteUrl', 'metaDescription']), body('value', 'Value')] }
 adminModules.notifications = { title: 'Website Notifications', name: 'notification', fields: [text('name', 'Title', { required: true }), body('message', 'Message'), text('url', 'Link URL'), publication] }
 adminModules.media = { title: 'Media Library', name: 'media', endpoint: '/api/media', fields: [text('name', 'Name'), text('alt', 'Alternative text'), text('url', 'Public URL', { readOnly: true })] }
-adminModules.seo = { title: 'SEO', name: 'SEO entry', endpoint: '/api/seo', existingOnly: true, removable: false, fields: [text('name', 'Page', { readOnly: true }), text('slug', 'URL', { readOnly: true }), text('metaTitle', 'Meta title'), body('metaDescription', 'Meta description'), text('canonical', 'Canonical URL')] }
+adminModules.seo = { title: 'SEO', name: 'SEO entry', endpoint: '/api/seo', existingOnly: true, fields: [text('name', 'Page', { readOnly: true }), text('slug', 'URL', { readOnly: true }), text('metaTitle', 'Meta title'), body('metaDescription', 'Meta description'), text('canonical', 'Canonical URL')] }
+adminModules['retailer-enrollments'] = { title: 'Saved customer drafts', name: 'customer draft', collection: 'enrollments', existingOnly: true, fields: [text('name', 'Customer name', { required: true }), text('mobile', 'Mobile', { required: true }), text('email', 'Email', { type: 'email' }), body('address', 'Address'), text('price', 'Device price', { type: 'number' }), text('down', 'Down payment', { type: 'number' }), text('months', 'EMI months', { type: 'number' }), text('date', 'First EMI date', { type: 'date' })] }
+adminModules['retailer-imei'] = { title: 'Saved IMEI drafts', name: 'IMEI draft', collection: 'imei-drafts', existingOnly: true, fields: [text('type', 'Key type', { readOnly: true }), text('firstImei', 'IMEI 1', { required: true, pattern: '[0-9]{15}' }), text('secondImei', 'IMEI 2', { required: true, pattern: '[0-9]{15}' })] }
+adminModules['retailer-credit-requests'] = { title: 'Credit check requests', name: 'credit check request', collection: 'credit-requests', existingOnly: true, fields: [text('name', 'Customer name', { required: true }), text('mobile', 'Mobile', { required: true }), text('panSuffix', 'PAN last four characters', { readOnly: true }), text('status', 'Status', { readOnly: true })] }
+adminModules['retailer-orders'] = { title: 'Credit purchase requests', name: 'purchase request', collection: 'orders', existingOnly: true, fields: [list('package', 'Package', ['Starter', 'Growth', 'Professional', 'Business']), text('amount', 'Amount', { type: 'number', readOnly: true }), text('status', 'Status', { readOnly: true })] }
 for (const key of ['categories', 'tags']) adminModules[key] = { title: key === 'categories' ? 'Categories' : 'Tags', name: key.slice(0, -1), fields: [text('name', 'Name', { required: true }), text('slug', 'Slug', { required: true }), body('description', 'Description')] }
 
 export const adminEditors = {

@@ -605,3 +605,13 @@ html {
     grid-template-columns: minmax(0, 1fr) !important;
   }
 }
+
+#root .nav-brand .devolyt-logo {
+  display: inline-block;
+  width: 240px;
+  height: auto;
+  max-width: min(240px, calc(100vw - 90px));
+  vertical-align: middle;
+  background: #fff;
+  border-radius: 4px;
+}

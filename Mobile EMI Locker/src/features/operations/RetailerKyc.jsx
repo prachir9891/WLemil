@@ -1,3 +1,4 @@
+import { KycSubmissions } from './KycSubmissions.jsx'
 import * as React from 'react'
 import { Link } from 'react-router-dom'
 import { encodeFile, readLocal, readLocalFile } from '../../shared/storage.js'
@@ -12,6 +13,7 @@ import {
 import { DocumentUpload } from './DocumentUpload.jsx'
 
 function RetailerKyc() {
+  const [revision, setRevision] = React.useState(0)
   const r = [
       'Identity Proof Front',
       'Identity Proof Back',
@@ -77,6 +79,7 @@ function RetailerKyc() {
                 status: 'pending',
               })
               s('Documents submitted for workspace review.')
+              setRevision(value => value + 1)
             } catch (error) {
               s(error.message)
             }
@@ -85,6 +88,7 @@ function RetailerKyc() {
           {'Review documents'}
         </Button>
       </Panel>
+      <KycSubmissions revision={revision} />
     </>
   )
 }

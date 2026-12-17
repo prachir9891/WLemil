@@ -17,7 +17,7 @@ process.env.DEFAULT_ADMIN_PASSWORD = 'Admin@123456'
 process.env.DEFAULT_ADMIN_NAME = 'Super Admin'
 
 const { default: app } = await import('../src/app.js')
-const { ensureMemoryDefaultAdmin } = await import('../src/utils/memoryStore.js')
+const { ensureMemoryDefaultAdmin, memoryStore } = await import('../src/utils/memoryStore.js')
 
 let server = null
 let baseUrl = ''
@@ -414,6 +414,78 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
     assert.equal(trafficRes.status, 200)
   })
 
+  it('edits and deletes pages and menu links in the admin and public site', async () => {
+    const { jar } = await loginWithCsrf('admin@mobileemilocker.com', 'Admin@123456')
+    const page = await api('/api/collections/pages/page-about-us', {
+      method: 'PUT', jar, body: { name: 'About our company', slug: '/about-our-company', metaTitle: 'About Devolyt' },
+    })
+    assert.equal(page.status, 200)
+    const editedPage = (await api('/api/site/bootstrap')).data
+    assert.equal(editedPage.pages.find((item) => item.id === 'page-about-us').originalSlug, '/about-us')
+    assert.ok(editedPage.hiddenPageSlugs.includes('/about-us'))
+    assert.equal((await api('/api/collections/pages/page-about-us', { method: 'DELETE', jar })).status, 200)
+    assert.equal((await api('/api/collections/pages', { jar })).data.records.some((item) => item.id === 'page-about-us'), false)
+    assert.ok((await api('/api/site/bootstrap')).data.hiddenPageSlugs.includes('/about-us'))
+    assert.ok((await api('/api/site/bootstrap')).data.hiddenPageSlugs.includes('/about-our-company'))
+
+    for (const collection of ['header-menu', 'footer-menu']) {
+      const records = (await api(`/api/collections/${collection}`, { jar })).data.records
+      const item = records[0]
+      const updated = await api(`/api/collections/${collection}/${item.id}`, {
+        method: 'PUT', jar, body: { name: 'Updated link' },
+      })
+      assert.equal(updated.status, 200)
+      const key = collection === 'header-menu' ? 'headerMenu' : 'footerMenu'
+      assert.equal((await api('/api/site/bootstrap')).data[key].find((entry) => entry.id === item.id).name, 'Updated link')
+      for (const entry of records) {
+        assert.equal((await api(`/api/collections/${collection}/${entry.id}`, { method: 'DELETE', jar })).status, 200)
+      }
+      assert.equal((await api(`/api/collections/${collection}`, { jar })).data.records.length, 0)
+      assert.equal((await api('/api/site/bootstrap')).data[key].length, 0)
+    }
+  })
+
+  it('manages website controls and retailer-owned records', async () => {
+    const { jar } = await loginWithCsrf('admin@mobileemilocker.com', 'Admin@123456')
+    const seoId = encodeURIComponent('pages:page-pricing')
+    assert.equal((await api(`/api/seo?id=${seoId}`, { method: 'POST', jar, body: { metaTitle: 'Custom title' } })).status, 200)
+    assert.equal((await api(`/api/seo?id=${seoId}`, { method: 'DELETE', jar })).status, 200)
+    assert.equal((await api('/api/seo', { jar })).data.records.find(item => item.id === 'pages:page-pricing').metaTitle, '')
+
+    memoryStore.emailOutbox.push({ _id: 'mail-test', recipient: 'a@example.com', subject: 'First', body: 'Draft', state: 'queued', attempts: 0 })
+    assert.equal((await api('/api/email?id=mail-test', { method: 'PUT', jar, body: { recipient: 'b@example.com', subject: 'Updated', body: 'New text' } })).status, 200)
+    assert.equal((await api('/api/email', { jar })).data.records.find(item => item.id === 'mail-test').recipient, 'b@example.com')
+    assert.equal((await api('/api/email?id=mail-test', { method: 'DELETE', jar })).status, 200)
+    assert.equal((await api('/api/email', { jar })).data.records.some(item => item.id === 'mail-test'), false)
+
+    for (const collection of ['enrollments', 'imei-drafts', 'kyc', 'credit-requests', 'orders', 'payments']) {
+      const created = await api(`/api/collections/${collection}`, { method: 'POST', jar, body: { name: 'Original', status: 'pending' } })
+      const id = created.data.record.id
+      const updated = await api(`/api/collections/${collection}/${id}`, { method: 'PUT', jar, body: { name: 'Changed' } })
+      assert.equal(updated.data.record.name, 'Changed')
+      assert.equal((await api(`/api/collections/${collection}/${id}`, { method: 'DELETE', jar })).status, 200)
+      assert.equal((await api(`/api/collections/${collection}`, { jar })).data.records.some(item => item.id === id), false)
+    }
+  })
+
+  it('adds, edits and deletes tags and website notifications', async () => {
+    const { jar } = await loginWithCsrf('admin@mobileemilocker.com', 'Admin@123456')
+    for (const [collection, body, key] of [
+      ['tags', { name: 'Device security', slug: 'device-security' }, 'tags'],
+      ['notifications', { name: 'Launch', message: 'Coming soon', status: 'Published' }, 'notifications'],
+    ]) {
+      const created = await api(`/api/collections/${collection}`, { method: 'POST', jar, body })
+      assert.equal(created.status, 200)
+      const id = created.data.record.id
+      const edited = await api(`/api/collections/${collection}?id=${encodeURIComponent(id)}`, { method: 'POST', jar, body: { name: 'Updated' } })
+      assert.equal(edited.status, 200)
+      assert.equal((await api('/api/site/bootstrap')).data[key].find(item => item.id === id).name, 'Updated')
+      assert.equal((await api(`/api/collections/${collection}?id=${encodeURIComponent(id)}`, { method: 'DELETE', jar })).status, 200)
+      assert.equal((await api(`/api/collections/${collection}`, { jar })).data.records.some(item => item.id === id), false)
+      assert.equal((await api('/api/site/bootstrap')).data[key].some(item => item.id === id), false)
+    }
+  })
+
   it('handles website inquiries, media upload/serve/delete, and super-distributor lifecycle', async () => {
     const { jar, res: loginRes } = await loginWithCsrf(
       'admin@mobileemilocker.com',
@@ -464,6 +536,14 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
     const uploadedRecord = mediaUpload.data.record
     assert.ok(uploadedRecord.url.startsWith('/uploads/'))
 
+    const mediaEdit = await api(`/api/media?id=${uploadedRecord.id}`, {
+      method: 'POST', jar, body: { name: 'updated.png', alt: 'Updated description' },
+    })
+    assert.equal(mediaEdit.status, 200)
+    assert.equal(mediaEdit.data.record.url, uploadedRecord.url)
+    assert.equal(mediaEdit.data.record.alt, 'Updated description')
+    assert.equal((await api('/api/media', { jar })).data.records.find(item => item.id === uploadedRecord.id).name, 'updated.png')
+
     const staticFetch = await fetch(`${baseUrl}${uploadedRecord.url}`)
     assert.equal(staticFetch.status, 200)
 
@@ -472,6 +552,7 @@ describe('Unified Backend API & CRUD Compatibility Suite', () => {
       jar,
     })
     assert.equal(mediaDelete.status, 200)
+    assert.equal((await api('/api/media', { jar })).data.records.some(item => item.id === uploadedRecord.id), false)
 
     // 3. Super Distributor create, approve KYC, soft-delete, restore
     const sdCreate = await api('/api/super-distributors', {

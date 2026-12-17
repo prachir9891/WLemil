@@ -1,9 +1,9 @@
 import { useSiteData } from "../context/SiteDataContext.jsx";
 
 export default function SiteFooter() {
-  const { footerMenu, settings } = useSiteData();
+  const { headerMenu, footerMenu, settings } = useSiteData();
   const whatsappNumber = String(settings.whatsapp || "918882653043").replace(/[^\d]/g, "") || "918882653043";
-  const footerLinks = footerMenu?.length
+  const footerLinks = footerMenu
     ? footerMenu
     : [
         { id: "fp-1", name: "Privacy Policy", url: "/privacy-policy" },
@@ -152,6 +152,21 @@ export default function SiteFooter() {
             className="collapse navbar-collapse show phoneurlbox"
             id="mobileNavigationContent"
           >
+            {headerMenu ? (
+              [...new Set(headerMenu.map((item) => item.parent || "Main Menu"))].map((group) => (
+                <div key={group}>
+                  <div className="phone-menu-category">{group}</div>
+                  <ul className="navbar-nav me-auto mb-3 mb-lg-0">
+                    {headerMenu.filter((item) => (item.parent || "Main Menu") === group).map((item) => (
+                      <li className="nav-item" key={item.id}>
+                        <a className="nav-link" href={item.url}><span>{item.name}</span></a>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))
+            ) : (
+              <>
             <div className="phone-menu-category">{"Main Menu"}</div>
             <ul className="navbar-nav me-auto mb-3 mb-lg-0">
               <li className="nav-item">
@@ -433,9 +448,11 @@ export default function SiteFooter() {
                 </a>
               </li>
             </ul>
+              </>
+            )}
           </div>
           <div className="copyrightfooter">
-            <span>{"Copyright © 2026 White Label EMI Locker"}</span>
+            <span>{"Copyright © 2026 Devolyt Technologies"}</span>
           </div>
         </div>
       </div>
@@ -564,7 +581,7 @@ export default function SiteFooter() {
             </form>
           </div>
           <div className="copyrightfooter">
-            <span>{"Copyright © 2026 White Label EMI Locker"}</span>
+            <span>{"Copyright © 2026 Devolyt Technologies"}</span>
           </div>
         </div>
       </div>
@@ -577,7 +594,7 @@ export default function SiteFooter() {
                   <p>
                     <b>
                       {
-                        `Copyright © 2026 ${settings.siteName || "White Label EMI Locker"} - All Rights Reserved.`
+                        `Copyright © 2026 Devolyt Technologies - All Rights Reserved.`
                       }{" "}
                       {footerLinks.map((item, idx) => (
                         <span key={item.id}>

@@ -1,3 +1,5 @@
+import { AdminRecordList } from '../admin/AdminRecords.jsx'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { submitWorkspaceRecord } from '../../shared/api.js'
 import {
@@ -10,6 +12,7 @@ import {
 } from '../../shared/components.jsx'
 
 function CreditCheck() {
+  const [revision, setRevision] = useState(0)
   const { notify: r } = useWorkspace()
   return (
     <>
@@ -42,6 +45,7 @@ function CreditCheck() {
                 consent: true,
                 status: 'pending-provider',
               })
+              setRevision(value => value + 1)
               r(
                 'Request recorded. A connected CIBIL provider is required to retrieve a score.',
               )
@@ -86,6 +90,7 @@ function CreditCheck() {
           </Button>
         </form>
       </Panel>
+      <AdminRecordList key={revision} moduleKey="retailer-credit-requests" />
     </>
   )
 }

@@ -1,3 +1,4 @@
+import { AdminRecordList } from '../admin/AdminRecords.jsx'
 import { useCustomerDirectory } from './useCustomerDirectory.js'
 import { PhoneBrand } from './PhoneBrand.jsx'
 import * as React from 'react'
@@ -25,7 +26,7 @@ function Customers() {
   React.useEffect(() => {
     h(r.get('search') || '')
   }, [r])
-  const { drafts, loading, error } = useCustomerDirectory()
+  const { drafts, loading, error, refresh } = useCustomerDirectory()
   const customers = drafts.length
     ? drafts
     : loading || error
@@ -251,6 +252,7 @@ function Customers() {
             </Button>
           </div>
         )}
+      <AdminRecordList moduleKey="retailer-enrollments" onChanged={refresh} />
       </>
     )
   )

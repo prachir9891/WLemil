@@ -1,6 +1,6 @@
 import * as React from 'react'
 import { n1 } from './fixtures.js'
-import { requestJson } from '../../shared/api.js'
+import { requestJson, sendJson } from '../../shared/api.js'
 import { RecordPayment } from './RecordPayment.jsx'
 import {
   Button,
@@ -14,6 +14,8 @@ import {
 function PaymentHistory() {
   const [records, setRecords] = React.useState([])
   const [editing, setEditing] = React.useState(null)
+  const [removing, setRemoving] = React.useState(null)
+  const [deleting, setDeleting] = React.useState(false)
   const [error, setError] = React.useState('')
   const [loading, setLoading] = React.useState(true)
 
@@ -249,6 +251,27 @@ function PaymentHistory() {
           >
             Edit payment
           </Button>
+          <Button kind="secondary" icon="Trash2" onClick={() => { setRemoving(m); y(null) }}>
+            Delete payment
+          </Button>
+        </Modal>
+      )}
+      {removing && (
+        <Modal title="Delete payment" onClose={() => setRemoving(null)}>
+          <p>Delete the payment record for {removing.name} of {n1(removing.amount)}?</p>
+          {error && <p role="alert">{error}</p>}
+          <div className="row">
+            <Button kind="secondary" onClick={() => setRemoving(null)}>Cancel</Button>
+            <Button disabled={deleting} onClick={async () => {
+              setDeleting(true)
+              setError('')
+              try {
+                await sendJson('/api/collections/payments?id=' + encodeURIComponent(removing.id), {}, 'DELETE')
+                setRecords(current => current.filter(record => record.id !== removing.id))
+                setRemoving(null)
+              } catch (failure) { setError(failure.message) } finally { setDeleting(false) }
+            }}>Delete</Button>
+          </div>
         </Modal>
       )}
       {editing && (

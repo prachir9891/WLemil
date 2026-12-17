@@ -2,7 +2,6 @@ import * as React from 'react'
 import { useLocation } from 'react-router-dom'
 import { Login } from '../features/account/Login.jsx'
 import { Registration } from '../features/account/Registration.jsx'
-import { assetBase } from '../features/operations/fixtures.js'
 import { getSession, sendJson } from '../shared/api.js'
 import { WorkspaceContext, Icon } from '../shared/components.jsx'
 import { readLocal, writeLocal } from '../shared/storage.js'
@@ -88,10 +87,7 @@ function WorkspaceApp() {
         />
       ) : !session ? (
         <main className="session-check" aria-busy="true">
-          <img
-            src={assetBase + 'mobile-emi-locker-logo.svg'}
-            alt="Mobile EMI Locker"
-          />
+          <img className="devolyt-logo" src="/admin/assets/devolyt-logo.jpeg" alt="Devolyt Technologies" />
         </main>
       ) : session.authenticated ? (
         <WorkspaceLayout />

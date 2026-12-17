@@ -45,7 +45,7 @@ function RecordForm({ schema, record, submit, cancel }) {
       </div>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         {schema.fields.filter(field => !(field.key === 'parent' && record?.originalUrl)).map(
-          ({ key, label, type, options, required, createRequired, readOnly }) => (
+          ({ key, label, type, options, required, createRequired, readOnly, pattern }) => (
             <label
               className={`field ${type === 'textarea' ? 'sm:col-span-2' : ''}`}
               key={key}
@@ -67,6 +67,7 @@ function RecordForm({ schema, record, submit, cancel }) {
                 <input
                   type={type}
                   name={key}
+                  pattern={pattern}
                   readOnly={readOnly}
                   required={required || (createRequired && !record?.id)}
                   defaultValue={type === 'password' ? undefined : record?.[key]}
@@ -105,11 +106,14 @@ function format(value, key) {
   return value
 }
 
-export function AdminRecordList({ moduleKey }) {
+export function AdminRecordList({ moduleKey, onChanged }) {
   const schema = adminModules[moduleKey]
   const [records, setRecords] = useState([])
   const [record, setRecord] = useState(null)
+  const [selectedId, setSelectedId] = useState('')
   const [remove, setRemove] = useState(null)
+  const [deleting, setDeleting] = useState(false)
+  const [deleteError, setDeleteError] = useState('')
   const [query, setQuery] = useState('')
   const [error, setError] = useState('')
   const [page, setPage] = useState(1)
@@ -144,6 +148,7 @@ export function AdminRecordList({ moduleKey }) {
   )
   const pages = Math.max(1, Math.ceil(results.length / limit))
   const currentPage = Math.min(page, pages)
+  const selected = records.find((entry) => entry.id === selectedId)
 
   return (
     <>
@@ -182,7 +187,18 @@ export function AdminRecordList({ moduleKey }) {
           >
             <Icon name="RefreshCw" size={18} />
           </button>
+          {moduleKey === 'media' && (
+            <div className="row">
+              <Button kind="secondary" icon="Pencil" disabled={!selected} onClick={() => setRecord(selected)}>
+                Edit
+              </Button>
+              <Button kind="secondary" icon="Trash2" disabled={!selected} onClick={() => { setDeleteError(''); setRemove(selected) }}>
+                Delete
+              </Button>
+            </div>
+          )}
         </div>
+        {moduleKey === 'media' && <p className="muted">{records.length ? 'Select an image to edit its details or delete it.' : 'Upload an image to enable Edit and Delete.'}</p>}
         {error && (
           <p className="notice" role="alert">
             {error}
@@ -192,6 +208,7 @@ export function AdminRecordList({ moduleKey }) {
           <table className="login-history-table">
             <thead>
               <tr>
+                {moduleKey === 'media' && <th scope="col">Select</th>}
                 {columns.map(({ key, label }) => (
                   <th key={key}>{label}</th>
                 ))}
@@ -203,6 +220,7 @@ export function AdminRecordList({ moduleKey }) {
                 .slice((currentPage - 1) * limit, currentPage * limit)
                 .map((entry) => (
                   <tr key={entry.id}>
+                    {moduleKey === 'media' && <td><input type="radio" name="selected-media" aria-label={'Select ' + (entry.name || 'image')} checked={selectedId === entry.id} onChange={() => setSelectedId(entry.id)} /></td>}
                     {columns.map(({ key }) => (
                       <td key={key}>{format(entry[key], key)}</td>
                     ))}
@@ -210,21 +228,23 @@ export function AdminRecordList({ moduleKey }) {
                       <td>
                         <div className="row">
                           <button
-                            className="iconbtn"
+                            className="admin-record-action"
                             type="button"
-                            aria-label={'Edit ' + entry.name}
+                            aria-label={'Edit ' + (entry.name || entry.title || schema.name)}
                             onClick={() => setRecord(entry)}
                           >
                             <Icon name="Pencil" size={16} />
+                            <span>Edit</span>
                           </button>
                           {schema.removable !== false && (
                             <button
-                              className="iconbtn"
+                              className="admin-record-action"
                               type="button"
-                              aria-label={'Delete ' + entry.name}
-                              onClick={() => setRemove(entry)}
+                              aria-label={'Delete ' + (entry.name || entry.title || schema.name)}
+                              onClick={() => { setDeleteError(''); setRemove(entry) }}
                             >
                               <Icon name="Trash2" size={16} />
+                              <span>Delete</span>
                             </button>
                           )}
                         </div>
@@ -234,7 +254,7 @@ export function AdminRecordList({ moduleKey }) {
                 ))}
               {!results.length && (
                 <tr>
-                  <td colSpan={columns.length + (schema.readOnly ? 0 : 1)}>
+                  <td colSpan={columns.length + (schema.readOnly ? 0 : 1) + (moduleKey === 'media' ? 1 : 0)}>
                     <div className="password-empty" role="status">
                       <Icon name="LayoutPanelTop" size={30} />
                       <h3>{loading ? 'Loading…' : 'No records found'}</h3>
@@ -277,33 +297,42 @@ export function AdminRecordList({ moduleKey }) {
             record={record}
             cancel={() => setRecord(null)}
             submit={async (values) => {
+              if (moduleKey === 'retailer-orders') values.amount = { Starter: 250, Growth: 450, Professional: 1000, Business: 1750 }[values.package]
               await sendJson(recordUrl(endpoint, record.id), values)
               setRecord(null)
               reload(revision + 1)
+              onChanged?.()
             }}
           />
         </Modal>
       )}
       {remove && (
         <Modal title={'Delete ' + schema.name} onClose={() => setRemove(null)}>
-          <p>Delete {remove.name}?</p>
+          <p>{moduleKey === 'seo' ? 'Clear the SEO fields for ' + (remove.name || remove.slug) + '?' : 'Delete ' + (remove.name || remove.title || schema.name) + '?'}</p>
+          {deleteError && <p className="notice" role="alert">{deleteError}</p>}
           <div className="row">
-            <Button kind="secondary" onClick={() => setRemove(null)}>
+            <Button kind="secondary" disabled={deleting} onClick={() => setRemove(null)}>
               Cancel
             </Button>
             <Button
+              disabled={deleting}
               onClick={async () => {
+                setDeleting(true)
+                setDeleteError('')
                 try {
                   await sendJson(recordUrl(endpoint, remove.id), {}, 'DELETE')
+                  if (remove.id === selectedId) setSelectedId('')
                   reload(revision + 1)
-                } catch (error) {
-                  setError(error.message)
-                } finally {
+                  onChanged?.()
                   setRemove(null)
+                } catch (error) {
+                  setDeleteError(error.message)
+                } finally {
+                  setDeleting(false)
                 }
               }}
             >
-              Delete
+              {deleting ? 'Deleting…' : 'Delete'}
             </Button>
           </div>
         </Modal>

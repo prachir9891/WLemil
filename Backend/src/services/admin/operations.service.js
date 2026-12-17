@@ -9,6 +9,7 @@ import { getCollectionModel } from '../../models/admin/Record.model.js'
 import { mirrorUpsertToWebsite } from '../../models/website/Record.model.js'
 import { ApiError } from '../../utils/ApiError.js'
 import { memoryStore } from '../../utils/memoryStore.js'
+import { saveCollectionRecords } from './collection.service.js'
 
 const { uploadsDir } = env
 const seoStores = ['pages', 'products', 'services', 'casestudies']
@@ -72,6 +73,16 @@ export async function uploadMedia(body) {
   return { ok: true, record }
 }
 
+export async function updateMedia(id, body, user) {
+  if (!id) throw new ApiError(400, 'Media ID is required.')
+  const exists = (await listMedia()).records.some((item) => item.id === String(id))
+  if (!exists) throw new ApiError(404, 'Media item not found.')
+  return saveCollectionRecords('media', user, id, {
+    name: String(body.name || '').slice(0, 200),
+    alt: String(body.alt || '').slice(0, 300),
+  })
+}
+
 export async function deleteMedia(id) {
   if (!id) throw new ApiError(400, 'Media ID is required.')
   let fileName = ''
@@ -109,7 +120,7 @@ export async function listSeoEntries() {
     docs = perStore.flat()
   }
 
-  const records = docs.map((d) => ({
+  const records = docs.filter((d) => d.payload?.status !== 'Deleted').map((d) => ({
     id: `${d.collectionName}:${d.recordId}`,
     collection: d.collectionName,
     recordId: d.recordId,
@@ -174,12 +185,33 @@ export async function listEmailQueue() {
       id: String(row._id),
       recipient: row.recipient,
       subject: row.subject,
+      body: row.body || '',
       state: row.state,
       attempts: row.attempts,
       last_error: row.lastError || '',
       created_at: row.createdAt,
     })),
   }
+}
+
+export async function changeEmail(id, body, remove = false) {
+  if (!id) throw new ApiError(400, 'Email ID is required.')
+  const changes = { recipient: String(body.recipient || '').trim(), subject: String(body.subject || '').trim(), body: String(body.body || '') }
+  if (!remove && (!changes.recipient || !changes.subject)) throw new ApiError(400, 'Recipient and subject are required.')
+  if (!isDbConnected()) {
+    const index = memoryStore.emailOutbox.findIndex((row) => String(row._id) === String(id))
+    if (index < 0) throw new ApiError(404, 'Email record not found.')
+    const row = memoryStore.emailOutbox[index]
+    if (!remove && row.state === 'sent') throw new ApiError(409, 'Sent email cannot be edited.')
+    if (remove) memoryStore.emailOutbox.splice(index, 1)
+    else Object.assign(row, changes)
+    return { ok: true }
+  }
+  const row = remove
+    ? await EmailOutbox.findByIdAndDelete(id)
+    : await EmailOutbox.findOneAndUpdate({ _id: id, state: { $ne: 'sent' } }, { $set: changes }, { new: true, runValidators: true })
+  if (!row) throw new ApiError(404, 'Email not found or already sent.')
+  return { ok: true }
 }
 
 export async function retryEmail(id) {

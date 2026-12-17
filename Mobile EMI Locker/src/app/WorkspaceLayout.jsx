@@ -157,13 +157,10 @@ export function WorkspaceLayout() {
           <Link
             to="/"
             className="brand"
-            aria-label="Mobile EMI Locker home"
+            aria-label="Devolyt Technologies home"
             onClick={closeDrawer}
           >
-            <img
-              src="/admin/assets/mobile-emi-locker-logo.svg"
-              alt="Mobile EMI Locker"
-            />
+            <img className="devolyt-logo" src="/admin/assets/devolyt-logo.jpeg" alt="Devolyt Technologies" />
           </Link>
           <button
             ref={closeButton}

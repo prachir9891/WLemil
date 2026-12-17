@@ -13,6 +13,7 @@ import { ApiError } from '../../utils/ApiError.js'
 import { ensureMemoryCmsSeed, memoryStore } from '../../utils/memoryStore.js'
 
 const FEATURED_FIRST_COLLECTIONS = new Set(['blogs', 'casestudies', 'notifications'])
+const SOFT_DELETE_COLLECTIONS = new Set(['pages', 'header-menu', 'footer-menu', 'layouts'])
 
 export const allowedCollections = new Set([
   'national-stockists',
@@ -78,7 +79,7 @@ export async function listCollectionRecords(collection, user) {
     const docs = Array.from(memoryStore.records.values())
       .filter((doc) => doc.collectionName === memoryKey)
       .sort((a, b) => a.displayOrder - b.displayOrder || new Date(b.createdAt) - new Date(a.createdAt))
-    const records = docs.map((doc) => ({ ...doc.payload, id: doc.recordId }))
+    const records = docs.filter((doc) => !SOFT_DELETE_COLLECTIONS.has(collection) || doc.payload?.status !== 'Deleted').map((doc) => ({ ...doc.payload, id: doc.recordId }))
     return { ok: true, records, revision: computeRevision(records) }
   }
 
@@ -86,7 +87,7 @@ export async function listCollectionRecords(collection, user) {
   const docs = await Model.find({ ownerId })
     .sort({ displayOrder: 1, createdAt: -1 })
     .lean()
-  const records = docs.map((doc) => ({ ...doc.payload, id: doc.recordId }))
+  const records = docs.filter((doc) => !SOFT_DELETE_COLLECTIONS.has(collection) || doc.payload?.status !== 'Deleted').map((doc) => ({ ...doc.payload, id: doc.recordId }))
   return { ok: true, records, revision: computeRevision(records) }
 }
 
@@ -168,6 +169,9 @@ export async function saveCollectionRecords(collection, user, id, body) {
     const merged = {
       ...(existing?.payload || {}),
       ...body,
+      ...(collection === 'pages' && existing?.payload?.slug && body.slug && body.slug !== existing.payload.slug
+        ? { originalSlug: existing.payload.originalSlug || existing.payload.slug }
+        : {}),
       ...(contentEdited ? { edited: true } : {}),
       id: recordId,
     }
@@ -265,6 +269,9 @@ export async function saveCollectionRecords(collection, user, id, body) {
   const merged = {
     ...(existing?.payload || {}),
     ...body,
+    ...(collection === 'pages' && existing?.payload?.slug && body.slug && body.slug !== existing.payload.slug
+      ? { originalSlug: existing.payload.originalSlug || existing.payload.slug }
+      : {}),
     ...(contentEdited ? { edited: true } : {}),
     id: recordId,
   }
@@ -315,7 +322,12 @@ export async function deleteCollectionRecord(collection, user, id) {
     const key = `${memoryKey}:${String(id)}`
     const deleted = memoryStore.records.get(key)
     if (!deleted) throw new ApiError(404, 'Record not found.')
-    memoryStore.records.delete(key)
+    if (SOFT_DELETE_COLLECTIONS.has(collection)) {
+      deleted.status = 'Deleted'
+      deleted.payload = { ...deleted.payload, status: 'Deleted' }
+    } else {
+      memoryStore.records.delete(key)
+    }
     memoryStore.history.push({
       _id: randomUUID(),
       userId: user._id,
@@ -328,11 +340,20 @@ export async function deleteCollectionRecord(collection, user, id) {
   }
 
   const Model = getCollectionModel(collection)
-  const deleted = await Model.findOneAndDelete({ ownerId, recordId: String(id) }).lean()
+  const deleted = SOFT_DELETE_COLLECTIONS.has(collection)
+    ? await Model.findOne({ ownerId, recordId: String(id) }).lean()
+    : await Model.findOneAndDelete({ ownerId, recordId: String(id) }).lean()
   if (!deleted) throw new ApiError(404, 'Record not found.')
 
   if (!ownerId) {
-    await mirrorDeleteToWebsite(collection, id)
+    if (SOFT_DELETE_COLLECTIONS.has(collection)) {
+      const fields = { ...deleted, status: 'Deleted', payload: { ...deleted.payload, status: 'Deleted' } }
+      delete fields._id
+      await Model.updateOne({ ownerId, recordId: String(id) }, { $set: fields })
+      await mirrorUpsertToWebsite(collection, String(id), fields)
+    } else {
+      await mirrorDeleteToWebsite(collection, id)
+    }
   }
 
   await History.create({

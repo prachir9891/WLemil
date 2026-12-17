@@ -17,10 +17,7 @@ export function AuthLayout({ title, description, children }) {
       <section className="reference-right">
         <div className="reference-form">
           <Link to="/" className="reference-logo">
-            <img
-              src="/admin/assets/mobile-emi-locker-logo.svg"
-              alt="Mobile EMI Locker"
-            />
+            <img className="devolyt-logo" src="/admin/assets/devolyt-logo.jpeg" alt="Devolyt Technologies" />
           </Link>
           <h1>{title}</h1>
           {description && <p>{description}</p>}

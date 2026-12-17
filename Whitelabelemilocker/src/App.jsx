@@ -74,7 +74,11 @@ function DynamicCatchAllRoute() {
     return <Navigate to="/" replace />;
   }
   const cmsPage = cmsPages.find((item) => item.slug === pathname);
-  if (cmsPage) return <DynamicCmsPage page={cmsPage} kind="Page" />;
+  if (cmsPage) {
+    const OriginalComponent = staticPathMap.get(cmsPage.originalSlug);
+    if (OriginalComponent && !cmsPage.description?.trim()) return <OriginalComponent />;
+    return <DynamicCmsPage page={cmsPage} kind="Page" />;
+  }
   const cmsProduct = products.find((item) => item.slug === pathname);
   if (cmsProduct) return <DynamicCmsPage page={cmsProduct} kind="Product" />;
   const cmsService = services.find((item) => item.slug === pathname);
@@ -88,6 +92,7 @@ function DynamicCatchAllRoute() {
 function StaticOrCmsRoute({ path, StaticComponent }) {
   const { pages: cmsPages, hiddenPageSlugs } = useSiteData();
   if (hiddenPageSlugs.has(path)) {
+    if (path === "/") return <main><p>This page is unavailable.</p></main>;
     return <Navigate to="/" replace />;
   }
   const cmsPage = cmsPages.find((item) => item.slug === path);

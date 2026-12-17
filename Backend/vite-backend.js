@@ -36,7 +36,7 @@ function isBackendPortOpen() {
 }
 
 async function waitForBackend(logger) {
-  const deadline = Date.now() + 10_000
+  const deadline = Date.now() + 15_000
   while (Date.now() < deadline) {
     try {
       const response = await fetch(target + '/api/health', { signal: AbortSignal.timeout(500) })
@@ -44,8 +44,9 @@ async function waitForBackend(logger) {
       if (response.ok) {
         if (health.service !== 'wlemil-backend') {
           logger.error(`[Backend] A different service is using port ${port}. Set BACKEND_PORT in Backend/.env.`)
+          return false
         }
-        return
+        return true
       }
     } catch {
       // The backend may still be starting.
@@ -53,35 +54,64 @@ async function waitForBackend(logger) {
     await setTimeout(150)
   }
   logger.warn(`[Backend] The API at ${target} is still unavailable.`)
+  return false
 }
 
 export function autoStartBackend() {
+  let starting = null
+
+  async function ensureBackend(logger) {
+    if (starting) return starting
+    starting = (async () => {
+      if (!(await isBackendPortOpen())) {
+        const spawned = spawn(process.execPath, [backendEntry], {
+          cwd: backendDir,
+          env: { ...process.env, BACKEND_PORT: String(port) },
+          stdio: 'inherit',
+        })
+        const stop = () => {
+          if (spawned.exitCode === null && spawned.signalCode === null) spawned.kill('SIGTERM')
+        }
+        process.once('exit', stop)
+        spawned.once('exit', () => process.off('exit', stop))
+        spawned.once('error', (err) => {
+          process.off('exit', stop)
+          logger.error(`[Backend] Could not start: ${err.message}`)
+        })
+        spawned.unref()
+      }
+      return waitForBackend(logger)
+    })()
+    try {
+      return await starting
+    } finally {
+      starting = null
+    }
+  }
+
+  function addRecoveryMiddleware(server) {
+    server.middlewares.use(async (req, res, next) => {
+      if (!/^\/(?:api|uploads)(?:\/|\?|$)/.test(req.url || '')) return next()
+      try {
+        if (await isBackendPortOpen()) return next()
+        if (await ensureBackend(server.config.logger)) return next()
+      } catch (error) {
+        server.config.logger.error(`[Backend] Could not recover: ${error.message}`)
+      }
+      res.writeHead(503, { 'Content-Type': 'application/json', 'Retry-After': '1' })
+      res.end(JSON.stringify({ ok: false, error: 'Backend is unavailable. Please try again.' }))
+    })
+  }
+
   return {
     name: 'auto-start-shared-backend',
     async configureServer(server) {
-      if (await isBackendPortOpen()) {
-        await waitForBackend(server.config.logger)
-        return
-      }
-
-      const child = spawn(process.execPath, [backendEntry], {
-        cwd: backendDir,
-        env: { ...process.env, BACKEND_PORT: String(port) },
-        stdio: 'inherit',
-      })
-      const stop = () => {
-        if (child.exitCode === null && child.signalCode === null) child.kill('SIGTERM')
-      }
-      // Vite closes and replaces its HTTP server on config reload within the same process.
-      process.once('exit', stop)
-      child.once('exit', () => process.off('exit', stop))
-      child.once('error', (err) => {
-        process.off('exit', stop)
-        server.config.logger.error(`[Backend] Could not start: ${err.message}`)
-      })
-      child.unref()
-
-      await waitForBackend(server.config.logger)
+      await ensureBackend(server.config.logger)
+      addRecoveryMiddleware(server)
+    },
+    async configurePreviewServer(server) {
+      await ensureBackend(server.config.logger)
+      addRecoveryMiddleware(server)
     },
   }
 }
